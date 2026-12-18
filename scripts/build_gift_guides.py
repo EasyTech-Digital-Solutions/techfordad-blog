@@ -44,7 +44,7 @@ def amazon(asin):
 GUIDES = [
     {
         "slug": "tech-gifts-for-elderly-parents",
-        "title": "Tech Gifts for Elderly Parents (2026 Guide) | TechForDad",
+        "title": "Tech Gifts for Elderly Parents (2027 Guide) | TechForDad",
         "h1": "Tech Gifts for Elderly Parents They Will Actually Use",
         "short": "Tech Gifts for Elderly Parents",
         "desc": "Tech gifts for elderly parents that are easy to use: a photo frame, video calls by voice, an e-reader, TV headphones and a big-button remote.",
@@ -312,7 +312,7 @@ GUIDES = [
     },
     {
         "slug": "tech-gifts-for-seniors-under-50",
-        "title": "Tech Gifts for Seniors Under $50 (2026) | TechForDad",
+        "title": "Tech Gifts for Seniors Under $50 (2027) | TechForDad",
         "h1": "Tech Gifts for Seniors Under $50",
         "short": "Tech Gifts Under $50",
         "desc": "Useful tech gifts for seniors under $50: a tracker, day clock, big-button remote, night lights, magnifier and a camera, with real prices.",
@@ -787,7 +787,7 @@ def hub_page():
 
     <p>Older parents are hard to shop for. They often have what they need, and a gift that adds a new device to manage can end up in a drawer. These guides focus on gifts that solve a real problem, and on setting them up so they get used.</p>
 
-    <p class="perk-line"><strong>Shopping the Black Friday sales?</strong> Our <a href="../blog/black-friday-deals-for-seniors.html">Black Friday list</a> shows which of our picks are worth buying on sale, with the usual price of each (<a href="../blog/black-friday-deals-for-seniors-canada.html">Canada version</a>).</p>
+    <p class="perk-line"><strong>Waiting for a sale?</strong> Our <a href="../blog/black-friday-deals-for-seniors.html">list of tech worth buying on sale</a> shows which of our picks are worth buying on sale, with the usual price of each (<a href="../blog/black-friday-deals-for-seniors-canada.html">Canada version</a>).</p>
 
     <div class="cards-grid" style="margin:28px 0">
 {''.join(cards)}    </div>

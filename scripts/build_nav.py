@@ -57,6 +57,8 @@ LABELS = {
     "best-blood-pressure-monitors-canada.html": "Blood pressure monitors",
     "best-home-security-for-seniors-canada.html": "Home security",
     "best-video-doorbells-for-seniors-canada.html": "Video doorbells",
+    "black-friday-deals-for-seniors.html": "Tech worth buying on sale",
+    "black-friday-deals-for-seniors-canada.html": "Tech worth buying on sale",
 }
 
 NAV_RE = re.compile(r'(<nav id="site-nav">)(.*?)(</nav>)', re.S)

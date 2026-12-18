@@ -8,6 +8,8 @@
 #   tests/run.sh --update-baseline tests/test_ui_a11y.py        re-record accessibility known issues (review the diff!)
 set -euo pipefail
 cd "$(dirname "$0")/.."
-[ -d .venv ] || python3 -m venv .venv
-./.venv/bin/pip -q install -r tests/requirements.txt
-exec ./.venv/bin/python -m pytest "$@"
+[ -d .venv ] || python3 -m venv .venv || python -m venv .venv
+# Linux and macOS put the venv's programs in .venv/bin, Windows (Git Bash) in .venv/Scripts.
+if [ -x .venv/bin/python ]; then VENV_BIN=.venv/bin; else VENV_BIN=.venv/Scripts; fi
+"$VENV_BIN/python" -m pip -q install -r tests/requirements.txt
+exec "$VENV_BIN/python" -m pytest "$@"

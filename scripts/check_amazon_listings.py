@@ -55,6 +55,11 @@ def parse(t):
     price=prices[0] if prices else g(r'name="items\[0\.base\]\[customerVisiblePrice\]\[displayString\]" value="(\$[\d,]+\.?\d*)"')
     strike=re.findall(r'data-a-strike="true"[^>]*>\s*<span class="a-offscreen">\s*(\$[\d,]+\.?\d*)',core)
     listp=strike[0] if strike else None
+    if not listp:
+        # Newer pages show the regular price as a "List Price: $X" (or "Typical price") label next to a deal price.
+        i=t.find('apex_desktop'); i=t.find('corePrice') if i<0 else i
+        m=re.search(r'(?:List Price|Typical price|Was):\s*(\$[\d,]+\.?\d*)',clean(t[i:i+20000])) if i>=0 else None
+        listp=m.group(1) if m else None
     # the product's own rating box: the first "out of 5 stars" on a page can belong to another product
     rating=g(r'id="acrPopover"[^>]*title="(\d(?:\.\d)?) out of 5 stars') or g(r'id="averageCustomerReviews".{0,1500}?(\d\.\d) out of 5 stars')
     cnt=g(r'id="acrCustomerReviewText"[^>]*>\s*\(?([\d,\.KkMm]+)')
@@ -74,14 +79,17 @@ def parse(t):
 def verify(asin):
     global ZIP_SET
     if not ZIP_SET:
+        # Try again on each product until it works: one dead or odd listing must not leave the whole run without US prices.
         ZIP_SET=set_zip(asin)
-        if not ZIP_SET: print('note: could not set the US delivery ZIP; from outside the US, buttons and prices may be missing',file=sys.stderr,flush=True)
+        if not ZIP_SET: print(f'note: could not set the US delivery ZIP on {asin}; will retry on the next product. Without it, from outside the US, buttons and prices may be missing',file=sys.stderr,flush=True)
         time.sleep(1.6)
     s,t=page(f'/dp/{asin}')
     if s!=200: return dict(asin=asin,status=s)
     if is_robot_check(t): return dict(asin=asin,status='blocked')
     return dict(asin=asin,status=s,**parse(t))
 if __name__=='__main__':
+    # Listing titles can contain characters the Windows console code page lacks (″, emoji); print UTF-8.
+    if hasattr(sys.stdout,'reconfigure'): sys.stdout.reconfigure(encoding='utf-8',errors='replace')
     out=[]
     for a in sys.argv[2:]:
         d=verify(a); out.append(d); print(json.dumps(d,ensure_ascii=False),flush=True); time.sleep(1.6)

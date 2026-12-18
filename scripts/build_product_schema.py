@@ -138,7 +138,10 @@ def main():
     if problems:
         print("\n".join(f"x {msg}" for msg in problems))
         sys.exit(1)
-    print(f"product schema: {n} pages {'OK' if check else 'written'}")
+    if check:
+        print(f"product schema: {len(PAGES)} pages checked, OK")
+    else:
+        print(f"product schema: {n} pages written")
 
 
 if __name__ == "__main__":

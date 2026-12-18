@@ -73,6 +73,7 @@ Never grow a baseline to make a failing test pass; fix the page, or ask first.
 ```
 ./.venv/bin/python tests/check_the_tests.py            # all 56 deliberate breakages (about 8 minutes)
 ./.venv/bin/python tests/check_the_tests.py affiliate  # only those with "affiliate" in the name
+# On Windows (Git Bash) the venv path is .venv/Scripts/python instead of .venv/bin/python.
 ```
 
 It breaks a temporary copy of the site (a wrong affiliate tag, a leaked secret, a JavaScript error, the print scroll bug...)
