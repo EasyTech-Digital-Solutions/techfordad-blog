@@ -105,7 +105,7 @@
         {"kind": "official", "title": "Statistics Canada: High blood pressure, Canadian Community Health Survey 2023", "url": "https://www150.statcan.gc.ca/n1/pub/82-570-x/2024001/section2-eng.htm", "used_for": "How many Canadian adults, and adults 65 and older, report high blood pressure"},
         {"kind": "official", "title": "Justice Canada: Medical Devices Regulations (SOR/98-282)", "url": "https://laws-lois.justice.gc.ca/eng/regulations/sor-98-282/page-2.html", "used_for": "That labelling must be in English and French for devices sold to the public"}
       ],
-      "note": "A&D's Canadian online shop currently shows \"Opening soon\" and Withings' Canadian site no longer shows a product page for the BPM Connect, so confirm that the A&D UA-767FAM and the Withings monitor are available in Canada before you buy. Hypertension Canada's list above is the place to check that a monitor is validated. At the time of writing, four of the five monitors on this page appear on that list; the Withings BPM Connect does not."
+      "note": "A&D's Canadian online shop currently shows \"Opening soon\", so confirm that the A&D UA-767FAM is available before you buy. Hypertension Canada's list above is the place to check that a monitor is validated. All five monitors on this page were on it when we checked on December 20, 2026: the Omron Platinum (BP5465), Iron (BP5000), Gold (BP5360) and Silver (BP5255), and the A&D UA-767FAM."
     },
     "blog/best-hearing-aids-for-seniors.html": {
       "sources": [

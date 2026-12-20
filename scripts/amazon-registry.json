@@ -26,18 +26,6 @@
       "asin": "B0FR16GZD6",
       "price": null,
       "used_in": [
-        "blog/black-friday-deals-for-seniors-canada.html"
-      ]
-    },
-    {
-      "id": "ca-amazon-fire-hd-10",
-      "name": "Amazon Fire HD 10",
-      "country": "ca",
-      "url": "https://www.amazon.ca/dp/B0BT752BRT",
-      "kind": "product",
-      "asin": "B0BT752BRT",
-      "price": null,
-      "used_in": [
         "blog/best-tablets-for-seniors-canada.html",
         "blog/black-friday-deals-for-seniors-canada.html"
       ]
@@ -109,9 +97,9 @@
       "id": "ca-apple-ipad-11th-generation",
       "name": "Apple iPad (11th Generation)",
       "country": "ca",
-      "url": "https://www.amazon.ca/dp/B0DZ76C2QV",
+      "url": "https://www.amazon.ca/dp/B0DZ7L4M9C",
       "kind": "product",
-      "asin": "B0DZ76C2QV",
+      "asin": "B0DZ7L4M9C",
       "price": null,
       "used_in": [
         "blog/best-tablets-for-seniors-canada.html"
@@ -145,9 +133,9 @@
       "id": "ca-apple-watch-se-3",
       "name": "Apple Watch SE 3",
       "country": "ca",
-      "url": "https://www.amazon.ca/dp/B0FQFTB8JX",
+      "url": "https://www.amazon.ca/dp/B0HJBL8G54",
       "kind": "product",
-      "asin": "B0FQFTB8JX",
+      "asin": "B0HJBL8G54",
       "price": null,
       "used_in": [
         "blog/best-medical-alert-systems-canada.html",
@@ -381,7 +369,8 @@
       "asin": "B0GN5R7L8N",
       "price": null,
       "used_in": [
-        "blog/best-tablets-for-seniors-canada.html"
+        "blog/best-tablets-for-seniors-canada.html",
+        "blog/black-friday-deals-for-seniors-canada.html"
       ]
     },
     {
@@ -398,24 +387,24 @@
       ]
     },
     {
-      "id": "ca-omron-iron",
-      "name": "Omron Iron",
+      "id": "ca-omron-gold",
+      "name": "Omron Gold",
       "country": "ca",
-      "url": "https://www.amazon.ca/dp/B0DN5ZMQ51",
+      "url": "https://www.amazon.ca/dp/B0DXXCTQD9",
       "kind": "product",
-      "asin": "B0DN5ZMQ51",
+      "asin": "B0DXXCTQD9",
       "price": null,
       "used_in": [
         "blog/best-blood-pressure-monitors-canada.html"
       ]
     },
     {
-      "id": "ca-omron-m4-connect-afib",
-      "name": "Omron M4 Connect AFib",
+      "id": "ca-omron-iron",
+      "name": "Omron Iron",
       "country": "ca",
-      "url": "https://www.amazon.ca/dp/B0G71QX9G7",
+      "url": "https://www.amazon.ca/dp/B0DN5ZMQ51",
       "kind": "product",
-      "asin": "B0G71QX9G7",
+      "asin": "B0DN5ZMQ51",
       "price": null,
       "used_in": [
         "blog/best-blood-pressure-monitors-canada.html"
@@ -522,9 +511,9 @@
       "id": "ca-samsung-galaxy-tab-a11-11-inch",
       "name": "Samsung Galaxy Tab A11+ (11-inch)",
       "country": "ca",
-      "url": "https://www.amazon.ca/dp/B0FVCSD838",
+      "url": "https://www.amazon.ca/dp/B0GXWWTWC8",
       "kind": "product",
-      "asin": "B0FVCSD838",
+      "asin": "B0GXWWTWC8",
       "price": null,
       "used_in": [
         "blog/best-tablets-for-seniors-canada.html",
@@ -1451,7 +1440,7 @@
       "url": "https://www.amazon.com/dp/B0HBSY43D2",
       "kind": "product",
       "asin": "B0HBSY43D2",
-      "price": null,
+      "price": "$999/pair",
       "used_in": [
         "blog/best-hearing-aids-for-seniors.html"
       ]
@@ -2047,12 +2036,12 @@
       ]
     },
     {
-      "id": "com-withings-sleep-analyzer",
-      "name": "Withings Sleep Analyzer",
+      "id": "com-withings-sleep",
+      "name": "Withings Sleep",
       "country": "us",
-      "url": "https://www.amazon.com/dp/B0845QFDWF",
+      "url": "https://www.amazon.com/dp/B078Z1B34S",
       "kind": "product",
-      "asin": "B0845QFDWF",
+      "asin": "B078Z1B34S",
       "price": null,
       "used_in": [
         "blog/best-sleep-trackers-for-seniors.html"

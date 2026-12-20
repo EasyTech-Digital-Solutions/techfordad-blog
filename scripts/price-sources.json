@@ -629,12 +629,40 @@
       "verified": "2026-12-18",
       "note": "Fixed on site: was shown as $25-35, a large and consistent error across 6+ sources."
     },
+    "Amazon Alexa Tablet 8 (Canada)": {
+      "method": "fetch",
+      "url": "https://www.amazon.ca/dp/B0FR16GZD6",
+      "price": "$299.99 CAD list ($169.99 on sale)",
+      "verified": "2026-12-20",
+      "note": "Replaced the Fire HD 10 on the Canada tablets page, which Amazon.ca only had used."
+    },
+    "Omron Gold BP5360 (Canada)": {
+      "method": "fetch",
+      "url": "https://www.amazon.ca/dp/B0DXXCTQD9",
+      "price": "$132.35 CAD (list $151.25)",
+      "verified": "2026-12-20",
+      "note": "Sold by Amazon.ca. Replaced the Omron M4 Connect AFib, whose listing was removed. BP5360 is on Hypertension Canada's list."
+    },
+    "Samsung Galaxy Tab A11+ (Canada)": {
+      "method": "fetch",
+      "url": "https://www.amazon.ca/dp/B0GXWWTWC8",
+      "price": "$349.99 CAD",
+      "verified": "2026-12-20",
+      "note": "Third-party seller TrustedTechCanada; few ratings. The earlier listing B0FVCSD838 has no offers."
+    },
+    "Samsung Galaxy A17 5G (Canada)": {
+      "method": "fetch",
+      "url": "https://www.amazon.ca/dp/B0HHNS3YRQ",
+      "price": "$288.94 CAD",
+      "verified": "2026-12-20",
+      "note": "Third-party seller BuyNCell, low stock on the day."
+    },
     "Withings Sleep Analyzer": {
       "method": "news",
       "url": "https://www.withings.com/en-us/products/sleep",
-      "price": "$199.95 official; retail typically $130-180",
-      "verified": "2026-09-30",
-      "note": "Site's $169.95 sits within the commonly cited range."
+      "price": "$199.95",
+      "verified": "2026-12-20",
+      "note": "Sold in the US as \"Withings Sleep\". Amazon.com B078Z1B34S read 2026-12-20: $199.95, sold by Amazon.com. The old link B0845QFDWF is no longer available. The listing promises snoring, sleep stages and heart rate, not sleep apnea detection, so the page must not claim it."
     },
     "OZI Sleep": {
       "method": "fetch",

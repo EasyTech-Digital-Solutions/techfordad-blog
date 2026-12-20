@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # "us-insert" (no Quick Picks list: inserted just before the first product section)
 PAGES = {
     "blog/best-tablets-for-seniors.html": ("us", ["ipad", "fire-hd10", "ipad-mini", "samsung", "fire-8"]),
-    "blog/best-tablets-for-seniors-canada.html": ("ca", ["ipad", "ipad-air", "samsung-tab-a11-plus", "fire-hd-10", "lenovo-tab"]),
+    "blog/best-tablets-for-seniors-canada.html": ("ca", ["ipad", "ipad-air", "samsung-tab-a11-plus", "lenovo-tab", "alexa-tablet-8"]),
     "blog/best-cell-phones-for-seniors.html": ("us", ["jitterbug", "iphone-se", "jitterbug-smart", "doro", "galaxy"]),
     "blog/best-cell-phones-for-seniors-canada.html": ("ca", ["iphone16", "samsung-a36", "samsung-a16", "doro", "artfone"]),
     "blog/best-medical-alert-systems.html": ("us", ["best-overall", "best-value", "best-mobile", "best-apple", "best-budget"]),
@@ -44,14 +44,14 @@ PAGES = {
     "blog/best-tv-remotes-for-seniors.html": ("us", ["flipper", "ge-bigeez", "smpl", "ge-4device", "ultrapro"]),
     "blog/black-friday-deals-for-seniors.html": ("us", ["medical-alert", "apple-watch-se", "airtag", "landairsea", "fire-hd-10", "fire-hd-8", "galaxy-tab", "ring-doorbell", "blink-doorbell", "blink-mini", "fire-tv-stick", "tv-ears", "audien"]),
     # Canada pages with a "Top Picks at a Glance" table
-    "blog/best-blood-pressure-monitors-canada.html": ("ca", ["omron-10", "omron-3", "omron-afib", "ad-medical", "withings"]),
+    "blog/best-blood-pressure-monitors-canada.html": ("ca", ["omron-10", "omron-3", "omron-gold", "ad-medical", "withings"]),
     "blog/best-cordless-phones-for-seniors-canada.html": ("ca", ["vtech", "panasonic", "clarity", "att", "budget"]),
     "blog/best-gps-trackers-for-seniors-canada.html": ("ca", ["lifeline", "lil-tracker", "angelsense", "tracki", "telus"]),
     "blog/best-hearing-aids-canada.html": ("ca", ["phonak", "resound", "oticon", "costco"]),
     "blog/best-home-security-for-seniors-canada.html": ("ca", ["telus", "ring", "abode", "rogers", "local"]),
     "blog/best-smartwatches-for-seniors-canada.html": ("ca", ["apple-watch-series-12", "apple-watch-se", "samsung-galaxy-watch", "lifeline-smartwatch", "garmin-venu"]),
     "blog/best-video-doorbells-for-seniors-canada.html": ("ca", ["ring-battery", "ring-plus", "google-nest", "eufy", "arlo"]),
-    "blog/black-friday-deals-for-seniors-canada.html": ("ca", ["medical-alert", "apple-watch-se", "airtag", "landairsea", "fire-hd-10", "fire-hd-8", "galaxy-tab", "ring-doorbell", "blink-doorbell", "blink-mini", "fire-tv-stick"]),
+    "blog/black-friday-deals-for-seniors-canada.html": ("ca", ["medical-alert", "apple-watch-se", "airtag", "landairsea", "lenovo-tab", "fire-hd-8", "galaxy-tab", "ring-doorbell", "blink-doorbell", "blink-mini", "fire-tv-stick"]),
     # US pages with no Quick Picks list: the section goes just before the first product review
     "blog/best-hearing-aids-for-seniors.html": ("us-insert", ["elehear", "jabra", "lexie", "audien", "eargo"]),
     "blog/best-smart-home-devices-for-seniors.html": ("us-insert", ["echo-show", "ring", "smart-lights", "thermostat", "alexa-together", "robot-vacuum", "smart-lock"]),
