@@ -393,11 +393,11 @@ GUIDES = [
             "The picks below are still tech-flavored, since that is what we know best, but each one earns its place by being used every day.",
         ],
         "products": [
-            {"name": "Aura Carver Mat digital frame (10-inch)", "asin": "B0BG3F79LF", "badge": "Family photos, always fresh",
+            {"name": "Aura Carver Mat digital frame (10-inch)", "asin": "B0GMKP21DQ", "badge": "Family photos, always fresh",
              "price": "about $179.99 (Aura, checked Oct 2026)",
              "why": "Family members send photos from a phone app and the frame updates itself. Amazon lists free unlimited cloud storage and no subscription.",
              "best": "Parents with lots of grandchildren far away",
-             "watch": "Each family member adds photos by app, so it suits families who share photos already."},
+             "watch": "Each family member adds photos by app, so it suits families who share photos already. On Amazon it is sold by third-party sellers right now."},
             {"name": "Ember Mug 2 (10 oz)", "asin": "B07NQPYGYD", "badge": "Coffee that stays hot",
              "price": "about $89.99 (Amazon, checked Sep 2026)",
              "why": "Holds a chosen temperature, so the last sip is as warm as the first.",

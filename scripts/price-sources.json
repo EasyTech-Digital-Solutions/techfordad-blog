@@ -401,6 +401,34 @@
       "price": "$27.99-$29 single / $79 4-pack",
       "verified": "2026-09-30"
     },
+    "ASUS Vivobook 16 (X1607QA-PB54)": {
+      "method": "fetch",
+      "url": "https://camelcamelcamel.com/product/B0HCPYBK67",
+      "price": "$449.99 (Amazon, Dec 17, 2026)",
+      "verified": "2026-12-20",
+      "note": "Sold by Amazon per camelcamelcamel (Amazon.com price history), read 2026-12-20. Specs from https://www.asus.com/us/laptops/for-home/vivobook/asus-vivobook-16-x1607q/techspec/ (Snapdragon X X1 26 100, 16GB, 16-inch anti-glare, 4.14 lbs). Replaced the Acer Aspire Lite 15 (B0HJG54TV2, no offers)."
+    },
+    "Apple MacBook Air M5 15-inch (Amazon)": {
+      "method": "fetch",
+      "url": "https://camelcamelcamel.com/product/B0GR114BV7",
+      "price": "$1,199.00 (Amazon, Dec 17, 2026)",
+      "verified": "2026-12-20",
+      "note": "camelcamelcamel (Amazon.com price history), read 2026-12-20. Link moved from the AppleCare+ listing B0GR6DQMFR (out of stock)."
+    },
+    "MedCenter 31-Day Talking Alarm (Amazon)": {
+      "method": "fetch",
+      "url": "https://camelcamelcamel.com/product/B000RZPL0M",
+      "price": "$79.95 (third-party new, Dec 20, 2026)",
+      "verified": "2026-12-20",
+      "note": "camelcamelcamel (Amazon.com price history), read 2026-12-20. Link moved from B0FHMZ8K2D (no offers)."
+    },
+    "Ring Alarm 8-piece kit (Ring.com, US)": {
+      "method": "fetch",
+      "url": "https://ring.com/products/security-system-alarm-8",
+      "price": "$259.99 regular, $149.99 on sale",
+      "verified": "2026-12-20",
+      "note": "No standalone Ring Alarm kit on Amazon.com (B07ZPMCW64 has no offers per camelcamelcamel), so the US page links Ring.com."
+    },
     "ASUS VivoBook 16": {
       "method": "news",
       "url": "https://www.asus.com/us/laptops/for-home/vivobook/vivobook-16-laptop-f1605/",

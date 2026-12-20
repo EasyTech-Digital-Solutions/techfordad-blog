@@ -605,18 +605,6 @@
       ]
     },
     {
-      "id": "com-acer-aspire-lite-15",
-      "name": "Acer Aspire Lite 15",
-      "country": "us",
-      "url": "https://www.amazon.com/dp/B0HJG54TV2",
-      "kind": "product",
-      "asin": "B0HJG54TV2",
-      "price": null,
-      "used_in": [
-        "blog/best-laptops-for-seniors.html"
-      ]
-    },
-    {
       "id": "com-acer-chromebook-plus-514",
       "name": "Acer Chromebook Plus 514",
       "country": "us",
@@ -905,9 +893,9 @@
       "id": "com-apple-macbook-air-m5-15-inch-2026",
       "name": "Apple MacBook Air M5 15-inch (2026)",
       "country": "us",
-      "url": "https://www.amazon.com/dp/B0GR6DQMFR",
+      "url": "https://www.amazon.com/dp/B0GR114BV7",
       "kind": "product",
-      "asin": "B0GR6DQMFR",
+      "asin": "B0GR114BV7",
       "price": null,
       "used_in": [
         "blog/best-laptops-for-seniors.html"
@@ -951,6 +939,18 @@
       "price": null,
       "used_in": [
         "blog/best-cell-phones-for-seniors.html"
+      ]
+    },
+    {
+      "id": "com-asus-vivobook-16",
+      "name": "ASUS Vivobook 16",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B0HCPYBK67",
+      "kind": "product",
+      "asin": "B0HCPYBK67",
+      "price": null,
+      "used_in": [
+        "blog/best-laptops-for-seniors.html"
       ]
     },
     {
@@ -1021,9 +1021,9 @@
       "id": "com-aura-carver-mat-digital-frame-10-inch",
       "name": "Aura Carver Mat digital frame (10-inch)",
       "country": "us",
-      "url": "https://www.amazon.com/dp/B0BG3F79LF",
+      "url": "https://www.amazon.com/dp/B0GMKP21DQ",
       "kind": "product",
-      "asin": "B0BG3F79LF",
+      "asin": "B0GMKP21DQ",
       "price": null,
       "used_in": [
         "gift-guides/gifts-for-elderly-parents-who-have-everything.html"
@@ -1625,9 +1625,9 @@
       "id": "com-medcenter-monthly-pill-organizer-with-talking-al",
       "name": "Medcenter Monthly Pill Organizer with Talking Alarm",
       "country": "us",
-      "url": "https://www.amazon.com/dp/B0FHMZ8K2D",
+      "url": "https://www.amazon.com/dp/B000RZPL0M",
       "kind": "product",
-      "asin": "B0FHMZ8K2D",
+      "asin": "B000RZPL0M",
       "price": null,
       "used_in": [
         "blog/best-pill-organizers-for-seniors.html"
@@ -1752,18 +1752,6 @@
       "price": null,
       "used_in": [
         "blog/how-to-set-up-ipad-for-elderly-parent.html"
-      ]
-    },
-    {
-      "id": "com-ring-alarm-security-kit",
-      "name": "Ring Alarm Security Kit",
-      "country": "us",
-      "url": "https://www.amazon.com/dp/B07ZPMCW64",
-      "kind": "product",
-      "asin": "B07ZPMCW64",
-      "price": null,
-      "used_in": [
-        "blog/best-home-security-for-seniors.html"
       ]
     },
     {
