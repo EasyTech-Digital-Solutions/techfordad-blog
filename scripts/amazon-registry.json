@@ -1755,6 +1755,18 @@
       ]
     },
     {
+      "id": "com-ring-alarm-security-kit",
+      "name": "Ring Alarm Security Kit",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B07ZPMCW64",
+      "kind": "product",
+      "asin": "B07ZPMCW64",
+      "price": null,
+      "used_in": [
+        "blog/best-home-security-for-seniors.html"
+      ]
+    },
+    {
       "id": "com-ring-battery-doorbell-2k",
       "name": "Ring Battery Doorbell 2K",
       "country": "us",

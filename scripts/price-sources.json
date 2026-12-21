@@ -425,9 +425,9 @@
     "Ring Alarm 8-piece kit (Ring.com, US)": {
       "method": "fetch",
       "url": "https://ring.com/products/security-system-alarm-8",
-      "price": "$259.99 regular, $149.99 on sale",
+      "price": "$249.99 on Amazon; $259.99 regular at Ring.com, $149.99 on sale",
       "verified": "2026-12-20",
-      "note": "No standalone Ring Alarm kit on Amazon.com (B07ZPMCW64 has no offers per camelcamelcamel), so the US page links Ring.com."
+      "note": "Amazon.com B07ZPMCW64: $249.99 sold by Amazon per camelcamelcamel (scanned 2026-12-21). It showed no offer on 2026-12-20, so stock comes and goes."
     },
     "ASUS VivoBook 16": {
       "method": "news",
