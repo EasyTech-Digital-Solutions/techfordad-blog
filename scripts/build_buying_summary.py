@@ -29,7 +29,7 @@ PAGES = {
     "blog/best-cell-phones-for-seniors.html": ("us", ["jitterbug", "iphone-se", "jitterbug-smart", "doro", "galaxy"]),
     "blog/best-cell-phones-for-seniors-canada.html": ("ca", ["iphone16", "samsung-a36", "samsung-a16", "doro", "artfone"]),
     "blog/best-medical-alert-systems.html": ("us", ["best-overall", "best-value", "best-mobile", "best-apple", "fall-included"]),
-    "blog/best-medical-alert-systems-canada.html": ("ca", ["medicalert", "telus", "lifeline", "senior-protection", "apple-watch"]),
+    "blog/best-medical-alert-systems-canada.html": ("ca", ["medicalert", "telus", "lifeline", "senior-protection", "apple-watch", "pixel-watch"]),
     "blog/best-e-readers-for-seniors.html": ("us", ["best-overall", "best-arthritis", "best-large-screen", "best-budget", "best-library"]),
     "blog/best-e-readers-for-seniors-canada.html": ("ca", ["kobo-clara-bw", "kobo-libra-colour", "kindle-paperwhite", "kobo-clara-colour"]),
     # US pages with a Quick Picks list

@@ -336,6 +336,18 @@
       ]
     },
     {
+      "id": "ca-google-pixel-watch-5",
+      "name": "Google Pixel Watch 5",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0H7X25DRT",
+      "kind": "product",
+      "asin": "B0H7X25DRT",
+      "price": null,
+      "used_in": [
+        "blog/best-medical-alert-systems-canada.html"
+      ]
+    },
+    {
       "id": "ca-kindle-unlimited",
       "name": "Kindle Unlimited",
       "country": "ca",

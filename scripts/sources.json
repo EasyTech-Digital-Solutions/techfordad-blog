@@ -28,6 +28,8 @@
         {"kind": "maker", "title": "Lifeline Canada", "url": "https://www.lifeline.ca/en/", "used_for": "Devices, monitoring and plans"},
         {"kind": "maker", "title": "Apple (Canada): Apple Watch SE", "url": "https://www.apple.com/ca/apple-watch-se-3/", "used_for": "Watch features and Canadian models"},
         {"kind": "maker", "title": "Apple Support (Canada): Use Fall Detection with Apple Watch", "url": "https://support.apple.com/en-ca/108896", "used_for": "How fall detection works and when it is on"},
+        {"kind": "maker", "title": "Google Pixel Watch Help: Safety features", "url": "https://support.google.com/googlepixelwatch/answer/12663810?hl=en-CA", "used_for": "Fall detection, supported countries and when the phone is needed"},
+        {"kind": "maker", "title": "Google Store (Canada): Pixel Watch 5", "url": "https://store.google.com/ca/product/pixel_watch_5?hl=en-CA", "used_for": "Canadian price, phone compatibility, battery life and water resistance"},
         {"kind": "official", "title": "Ontario: Assistive Devices Program", "url": "https://www.ontario.ca/page/assistive-devices-program", "used_for": "What the program covers; it does not fund medical alert systems"},
         {"kind": "official", "title": "British Columbia: Home and community care", "url": "https://www2.gov.bc.ca/gov/content/health/accessing-health-care/home-community-care", "used_for": "BC's home and community care services"},
         {"kind": "official", "title": "Alberta: Continuing care", "url": "https://www.alberta.ca/continuing-care", "used_for": "Alberta's continuing care programs"}
