@@ -105,7 +105,7 @@
         {"kind": "official", "title": "Statistics Canada: High blood pressure, Canadian Community Health Survey 2023", "url": "https://www150.statcan.gc.ca/n1/pub/82-570-x/2024001/section2-eng.htm", "used_for": "How many Canadian adults, and adults 65 and older, report high blood pressure"},
         {"kind": "official", "title": "Justice Canada: Medical Devices Regulations (SOR/98-282)", "url": "https://laws-lois.justice.gc.ca/eng/regulations/sor-98-282/page-2.html", "used_for": "That labelling must be in English and French for devices sold to the public"}
       ],
-      "note": "A&D's Canadian online shop currently shows \"Opening soon\" and Withings' Canadian site no longer shows a product page for the BPM Connect, so confirm that the A&D UA-767FAM and the Withings monitor are available in Canada before you buy. Hypertension Canada's list above is the place to check that a monitor is validated. At the time of writing, four of the five monitors on this page appear on that list; the Withings BPM Connect does not."
+      "note": "A&D's Canadian online shop currently shows \"Opening soon\", so confirm that the A&D UA-767FAM is available before you buy. Hypertension Canada's list above is the place to check that a monitor is validated. All five monitors on this page were on it when we checked on December 20, 2026: the Omron Platinum (BP5465), Iron (BP5000), Gold (BP5360) and Silver (BP5255), and the A&D UA-767FAM."
     },
     "blog/best-hearing-aids-for-seniors.html": {
       "sources": [
@@ -243,7 +243,8 @@
       "sources": [
         {"kind": "maker", "title": "Hero: Pricing", "url": "https://herohealth.com/pricing/", "used_for": "Device and plan prices for the Hero dispenser"},
         {"kind": "maker", "title": "e-Pill: Medcenter Monthly Pill Organizer", "url": "https://www.epill.com/medcenter.html", "used_for": "List price and product details"},
-        {"kind": "official", "title": "Medicare: Durable medical equipment (DME) coverage", "url": "https://www.medicare.gov/coverage/durable-medical-equipment-dme-coverage", "used_for": "What Original Medicare covers as durable medical equipment"}
+        {"kind": "official", "title": "Medicare: What Part B covers", "url": "https://www.medicare.gov/providers-services/original-medicare/part-b", "used_for": "That Original Medicare Part B covers durable medical equipment"},
+        {"kind": "official", "title": "eCFR: 42 CFR 410.38, durable medical equipment scope and conditions", "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.38", "used_for": "That Medicare Part B pays for durable medical equipment used at home and requires a written order", "skip_verify": true}
       ],
       "note": "Prices and plans change, so confirm them on the maker's page. Not every dispenser on this page is listed, only those whose own page we could check."
     },
@@ -352,11 +353,11 @@
         {"kind": "maker", "title": "Bay Alarm Medical", "url": "https://www.bayalarmmedical.com/", "used_for": "Bay Alarm Medical's devices, starting monthly prices and current offer"},
         {"kind": "maker", "title": "Medical Guardian", "url": "https://www.medicalguardian.com/", "used_for": "Medical Guardian's systems and current offers"},
         {"kind": "maker", "title": "TV Ears: Systems", "url": "https://www.tvears.com/collections/tv-ears", "used_for": "TV Ears systems and their list prices"},
-        {"kind": "maker", "title": "Amazon: Holiday return policy 2025", "url": "https://www.aboutamazon.com/news/retail/amazon-holiday-return-policy-2025", "used_for": "Amazon's 2025 holiday return window, including the shorter window for Apple products"},
+        {"kind": "maker", "title": "Amazon: Holiday return policy", "url": "https://www.aboutamazon.com/news/retail/amazon-holiday-return-policy", "used_for": "Amazon's 2026 holiday return window, including the shorter window for Apple products"},
         {"kind": "authority", "title": "NIDCD: Assistive devices for people with hearing, voice, speech, or language disorders", "url": "https://www.nidcd.nih.gov/health/assistive-devices-people-hearing-voice-speech-or-language-disorders", "used_for": "What assistive listening devices are, how infrared systems work, and that they can be used with or without hearing aids"},
         {"kind": "official", "title": "FDA: OTC hearing aids, what you should know", "url": "https://www.fda.gov/medical-devices/hearing-aids/otc-hearing-aids-what-you-should-know", "used_for": "Who over-the-counter hearing aids are for, and the warning signs that need a doctor first"}
       ],
-      "note": "Prices, plans and offers change quickly around Black Friday. Confirm them on the maker's or provider's own page before you buy."
+      "note": "Prices, plans and offers change quickly around big sales. Confirm them on the maker's or provider's own page before you buy."
     },
     "blog/black-friday-deals-for-seniors-canada.html": {
       "sources": [
@@ -365,7 +366,7 @@
         {"kind": "maker", "title": "TELUS: LivingWell Companion Home", "url": "https://www.telus.com/en/personal-health/livingwell-companion", "used_for": "LivingWell Companion Home monthly prices, term and activation fee"},
         {"kind": "maker", "title": "Lifeline Canada", "url": "https://www.lifeline.ca/en/", "used_for": "Lifeline's home and mobile services, fall detection limits and current offer"}
       ],
-      "note": "Prices, plans and offers change quickly around Black Friday. Confirm them on the maker's or provider's own page before you buy."
+      "note": "Prices, plans and offers change quickly around big sales. Confirm them on the maker's or provider's own page before you buy."
     }
   }
 }

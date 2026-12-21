@@ -1,0 +1,46 @@
+{
+  "title": "TechForDad, December 2026",
+  "subject": "New tech for Mom or Dad this holiday? How to set it up so it gets used",
+  "preview": "Setting up a gift, the return deadlines, and Boxing Day in Canada.",
+  "intro": [
+    "Hello,",
+    "If a tablet, phone or smart speaker is going to a parent this holiday, the gift is only half the job. The other half is the hour you spend setting it up with them, so it is still being used in February. Here is what to do during the visit, plus the return deadlines in case something is not right."
+  ],
+  "blocks": [
+    {
+      "heading": "Set it up together, before you leave",
+      "paragraphs": [
+        "Make the text bigger, put the three apps they will use on the first screen, and add yourself as an emergency contact. Then have your parent do each task once while you watch, rather than doing it for them.",
+        "Our step-by-step iPad guide walks through the settings that matter most for an older parent, from text size to emergency contacts."
+      ],
+      "button": {"text": "Read the iPad setup guide", "url": "https://www.techfordad.com/blog/how-to-set-up-ipad-for-elderly-parent.html"}
+    },
+    {
+      "heading": "If the gift is not right: the return deadlines",
+      "paragraphs": [
+        "For the 2026 holiday season, Amazon says most items bought from November 1 to December 31 can be returned until January 31, 2027, and Apple-branded products until January 15, 2027. Check the order page for the exact terms of each item.",
+        "For medical alert plans, ask the provider about its trial period and cancellation terms before the first bill."
+      ]
+    },
+    {
+      "heading": "In Canada? Boxing Day is December 26",
+      "paragraphs": [
+        "Many Canadian retailers run their biggest sales of the year on Boxing Day and through Boxing Week. Our Canadian list shows eleven picks sold here, with the regular price in CAD where we could confirm it, so you can tell whether a Boxing Day price is a real deal."
+      ],
+      "button": {"text": "See the Canadian picks", "url": "https://www.techfordad.com/blog/black-friday-deals-for-seniors-canada.html"},
+      "after": [
+        {"text": "In the US? ", "link_text": "The US list", "url": "https://www.techfordad.com/blog/black-friday-deals-for-seniors.html", "tail": " has thirteen picks with their usual prices, for the next time a sale comes round."}
+      ]
+    },
+    {
+      "heading": "If you only do one thing",
+      "paragraphs": [
+        "If your parent lives alone, the holiday visit is a good time to talk about a medical alert. It matters more than any gadget, and it is easier to agree on face to face."
+      ],
+      "button": {"text": "Compare medical alert systems", "url": "https://www.techfordad.com/blog/best-medical-alert-systems.html"},
+      "after": [
+        {"text": "In Canada? ", "link_text": "Compare Canadian medical alert services", "url": "https://www.techfordad.com/blog/best-medical-alert-systems-canada.html", "tail": "."}
+      ]
+    }
+  ]
+}

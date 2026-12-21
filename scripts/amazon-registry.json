@@ -26,18 +26,6 @@
       "asin": "B0FR16GZD6",
       "price": null,
       "used_in": [
-        "blog/black-friday-deals-for-seniors-canada.html"
-      ]
-    },
-    {
-      "id": "ca-amazon-fire-hd-10",
-      "name": "Amazon Fire HD 10",
-      "country": "ca",
-      "url": "https://www.amazon.ca/dp/B0BT752BRT",
-      "kind": "product",
-      "asin": "B0BT752BRT",
-      "price": null,
-      "used_in": [
         "blog/best-tablets-for-seniors-canada.html",
         "blog/black-friday-deals-for-seniors-canada.html"
       ]
@@ -109,9 +97,9 @@
       "id": "ca-apple-ipad-11th-generation",
       "name": "Apple iPad (11th Generation)",
       "country": "ca",
-      "url": "https://www.amazon.ca/dp/B0DZ76C2QV",
+      "url": "https://www.amazon.ca/dp/B0DZ7L4M9C",
       "kind": "product",
-      "asin": "B0DZ76C2QV",
+      "asin": "B0DZ7L4M9C",
       "price": null,
       "used_in": [
         "blog/best-tablets-for-seniors-canada.html"
@@ -145,9 +133,9 @@
       "id": "ca-apple-watch-se-3",
       "name": "Apple Watch SE 3",
       "country": "ca",
-      "url": "https://www.amazon.ca/dp/B0FQFTB8JX",
+      "url": "https://www.amazon.ca/dp/B0HJBL8G54",
       "kind": "product",
-      "asin": "B0FQFTB8JX",
+      "asin": "B0HJBL8G54",
       "price": null,
       "used_in": [
         "blog/best-medical-alert-systems-canada.html",
@@ -381,7 +369,8 @@
       "asin": "B0GN5R7L8N",
       "price": null,
       "used_in": [
-        "blog/best-tablets-for-seniors-canada.html"
+        "blog/best-tablets-for-seniors-canada.html",
+        "blog/black-friday-deals-for-seniors-canada.html"
       ]
     },
     {
@@ -398,24 +387,24 @@
       ]
     },
     {
-      "id": "ca-omron-iron",
-      "name": "Omron Iron",
+      "id": "ca-omron-gold",
+      "name": "Omron Gold",
       "country": "ca",
-      "url": "https://www.amazon.ca/dp/B0DN5ZMQ51",
+      "url": "https://www.amazon.ca/dp/B0DXXCTQD9",
       "kind": "product",
-      "asin": "B0DN5ZMQ51",
+      "asin": "B0DXXCTQD9",
       "price": null,
       "used_in": [
         "blog/best-blood-pressure-monitors-canada.html"
       ]
     },
     {
-      "id": "ca-omron-m4-connect-afib",
-      "name": "Omron M4 Connect AFib",
+      "id": "ca-omron-iron",
+      "name": "Omron Iron",
       "country": "ca",
-      "url": "https://www.amazon.ca/dp/B0G71QX9G7",
+      "url": "https://www.amazon.ca/dp/B0DN5ZMQ51",
       "kind": "product",
-      "asin": "B0G71QX9G7",
+      "asin": "B0DN5ZMQ51",
       "price": null,
       "used_in": [
         "blog/best-blood-pressure-monitors-canada.html"
@@ -522,9 +511,9 @@
       "id": "ca-samsung-galaxy-tab-a11-11-inch",
       "name": "Samsung Galaxy Tab A11+ (11-inch)",
       "country": "ca",
-      "url": "https://www.amazon.ca/dp/B0FVCSD838",
+      "url": "https://www.amazon.ca/dp/B0GXWWTWC8",
       "kind": "product",
-      "asin": "B0FVCSD838",
+      "asin": "B0GXWWTWC8",
       "price": null,
       "used_in": [
         "blog/best-tablets-for-seniors-canada.html",
@@ -613,18 +602,6 @@
       "price": null,
       "used_in": [
         "blog/best-cordless-phones-for-seniors-canada.html"
-      ]
-    },
-    {
-      "id": "com-acer-aspire-lite-15",
-      "name": "Acer Aspire Lite 15",
-      "country": "us",
-      "url": "https://www.amazon.com/dp/B0HJG54TV2",
-      "kind": "product",
-      "asin": "B0HJG54TV2",
-      "price": null,
-      "used_in": [
-        "blog/best-laptops-for-seniors.html"
       ]
     },
     {
@@ -916,9 +893,9 @@
       "id": "com-apple-macbook-air-m5-15-inch-2026",
       "name": "Apple MacBook Air M5 15-inch (2026)",
       "country": "us",
-      "url": "https://www.amazon.com/dp/B0GR6DQMFR",
+      "url": "https://www.amazon.com/dp/B0GR114BV7",
       "kind": "product",
-      "asin": "B0GR6DQMFR",
+      "asin": "B0GR114BV7",
       "price": null,
       "used_in": [
         "blog/best-laptops-for-seniors.html"
@@ -962,6 +939,18 @@
       "price": null,
       "used_in": [
         "blog/best-cell-phones-for-seniors.html"
+      ]
+    },
+    {
+      "id": "com-asus-vivobook-16",
+      "name": "ASUS Vivobook 16",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B0HCPYBK67",
+      "kind": "product",
+      "asin": "B0HCPYBK67",
+      "price": null,
+      "used_in": [
+        "blog/best-laptops-for-seniors.html"
       ]
     },
     {
@@ -1032,9 +1021,9 @@
       "id": "com-aura-carver-mat-digital-frame-10-inch",
       "name": "Aura Carver Mat digital frame (10-inch)",
       "country": "us",
-      "url": "https://www.amazon.com/dp/B0BG3F79LF",
+      "url": "https://www.amazon.com/dp/B0GMKP21DQ",
       "kind": "product",
-      "asin": "B0BG3F79LF",
+      "asin": "B0GMKP21DQ",
       "price": null,
       "used_in": [
         "gift-guides/gifts-for-elderly-parents-who-have-everything.html"
@@ -1451,7 +1440,7 @@
       "url": "https://www.amazon.com/dp/B0HBSY43D2",
       "kind": "product",
       "asin": "B0HBSY43D2",
-      "price": null,
+      "price": "$999/pair",
       "used_in": [
         "blog/best-hearing-aids-for-seniors.html"
       ]
@@ -1636,9 +1625,9 @@
       "id": "com-medcenter-monthly-pill-organizer-with-talking-al",
       "name": "Medcenter Monthly Pill Organizer with Talking Alarm",
       "country": "us",
-      "url": "https://www.amazon.com/dp/B0FHMZ8K2D",
+      "url": "https://www.amazon.com/dp/B000RZPL0M",
       "kind": "product",
-      "asin": "B0FHMZ8K2D",
+      "asin": "B000RZPL0M",
       "price": null,
       "used_in": [
         "blog/best-pill-organizers-for-seniors.html"
@@ -1763,18 +1752,6 @@
       "price": null,
       "used_in": [
         "blog/how-to-set-up-ipad-for-elderly-parent.html"
-      ]
-    },
-    {
-      "id": "com-ring-alarm-security-kit",
-      "name": "Ring Alarm Security Kit",
-      "country": "us",
-      "url": "https://www.amazon.com/dp/B07ZPMCW64",
-      "kind": "product",
-      "asin": "B07ZPMCW64",
-      "price": null,
-      "used_in": [
-        "blog/best-home-security-for-seniors.html"
       ]
     },
     {
@@ -2047,12 +2024,12 @@
       ]
     },
     {
-      "id": "com-withings-sleep-analyzer",
-      "name": "Withings Sleep Analyzer",
+      "id": "com-withings-sleep",
+      "name": "Withings Sleep",
       "country": "us",
-      "url": "https://www.amazon.com/dp/B0845QFDWF",
+      "url": "https://www.amazon.com/dp/B078Z1B34S",
       "kind": "product",
-      "asin": "B0845QFDWF",
+      "asin": "B078Z1B34S",
       "price": null,
       "used_in": [
         "blog/best-sleep-trackers-for-seniors.html"

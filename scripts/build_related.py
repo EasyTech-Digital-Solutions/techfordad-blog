@@ -47,7 +47,7 @@ TOPICS = {
     "sleep": ("blog/best-sleep-trackers-for-seniors.html", None, "Best Sleep Trackers for Seniors", None, "Simple ways to track sleep without a wearable"),
     "pills": ("blog/best-pill-organizers-for-seniors.html", None, "Best Pill Organizers for Seniors", None, "Organizers and reminders that help medication get taken"),
     "caregiver": ("guides/caregiver-resources.html", "guides/caregiver-resources.html", "Caregiver Resources & Support Tools", "Caregiver Resources & Support Tools", "Tools and support for the family doing the caring"),
-    "black-friday": ("blog/black-friday-deals-for-seniors.html", "blog/black-friday-deals-for-seniors-canada.html", "Black Friday Tech for Seniors 2026", "Black Friday Tech for Seniors in Canada 2026", "Products worth buying if the price drops this year"),
+    "black-friday": ("blog/black-friday-deals-for-seniors.html", "blog/black-friday-deals-for-seniors-canada.html", "Tech for Seniors Worth Buying on Sale", "Tech for Seniors Worth Buying on Sale in Canada", "Products worth buying when the price drops, with the usual price of each"),
     "checklist": ("guides/7-tech-essentials-checklist.html", "guides/7-tech-essentials-checklist.html", "7 Tech Essentials for a Senior Home", "7 Tech Essentials for a Senior Home", "A short list to start with"),
 }
 

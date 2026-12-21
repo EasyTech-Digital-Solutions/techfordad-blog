@@ -44,7 +44,7 @@ def amazon(asin):
 GUIDES = [
     {
         "slug": "tech-gifts-for-elderly-parents",
-        "title": "Tech Gifts for Elderly Parents (2026 Guide) | TechForDad",
+        "title": "Tech Gifts for Elderly Parents (2027 Guide) | TechForDad",
         "h1": "Tech Gifts for Elderly Parents They Will Actually Use",
         "short": "Tech Gifts for Elderly Parents",
         "desc": "Tech gifts for elderly parents that are easy to use: a photo frame, video calls by voice, an e-reader, TV headphones and a big-button remote.",
@@ -312,7 +312,7 @@ GUIDES = [
     },
     {
         "slug": "tech-gifts-for-seniors-under-50",
-        "title": "Tech Gifts for Seniors Under $50 (2026) | TechForDad",
+        "title": "Tech Gifts for Seniors Under $50 (2027) | TechForDad",
         "h1": "Tech Gifts for Seniors Under $50",
         "short": "Tech Gifts Under $50",
         "desc": "Useful tech gifts for seniors under $50: a tracker, day clock, big-button remote, night lights, magnifier and a camera, with real prices.",
@@ -393,11 +393,11 @@ GUIDES = [
             "The picks below are still tech-flavored, since that is what we know best, but each one earns its place by being used every day.",
         ],
         "products": [
-            {"name": "Aura Carver Mat digital frame (10-inch)", "asin": "B0BG3F79LF", "badge": "Family photos, always fresh",
+            {"name": "Aura Carver Mat digital frame (10-inch)", "asin": "B0GMKP21DQ", "badge": "Family photos, always fresh",
              "price": "about $179.99 (Aura, checked Oct 2026)",
              "why": "Family members send photos from a phone app and the frame updates itself. Amazon lists free unlimited cloud storage and no subscription.",
              "best": "Parents with lots of grandchildren far away",
-             "watch": "Each family member adds photos by app, so it suits families who share photos already."},
+             "watch": "Each family member adds photos by app, so it suits families who share photos already. On Amazon it is sold by third-party sellers right now."},
             {"name": "Ember Mug 2 (10 oz)", "asin": "B07NQPYGYD", "badge": "Coffee that stays hot",
              "price": "about $89.99 (Amazon, checked Sep 2026)",
              "why": "Holds a chosen temperature, so the last sip is as warm as the first.",
@@ -787,7 +787,7 @@ def hub_page():
 
     <p>Older parents are hard to shop for. They often have what they need, and a gift that adds a new device to manage can end up in a drawer. These guides focus on gifts that solve a real problem, and on setting them up so they get used.</p>
 
-    <p class="perk-line"><strong>Shopping the Black Friday sales?</strong> Our <a href="../blog/black-friday-deals-for-seniors.html">Black Friday list</a> shows which of our picks are worth buying on sale, with the usual price of each (<a href="../blog/black-friday-deals-for-seniors-canada.html">Canada version</a>).</p>
+    <p class="perk-line"><strong>Waiting for a sale?</strong> Our <a href="../blog/black-friday-deals-for-seniors.html">list of tech worth buying on sale</a> shows which of our picks are worth buying on sale, with the usual price of each (<a href="../blog/black-friday-deals-for-seniors-canada.html">Canada version</a>).</p>
 
     <div class="cards-grid" style="margin:28px 0">
 {''.join(cards)}    </div>
