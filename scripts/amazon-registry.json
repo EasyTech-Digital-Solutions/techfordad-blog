@@ -82,6 +82,18 @@
       ]
     },
     {
+      "id": "ca-angelsense-guardian-kit",
+      "name": "AngelSense Guardian Kit",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B08211HC64",
+      "kind": "product",
+      "asin": "B08211HC64",
+      "price": null,
+      "used_in": [
+        "blog/best-gps-trackers-for-seniors-canada.html"
+      ]
+    },
+    {
       "id": "ca-apple-airtag-2nd-generation-4-pack",
       "name": "Apple AirTag (2nd Generation) 4-Pack",
       "country": "ca",
@@ -204,6 +216,18 @@
       ]
     },
     {
+      "id": "ca-avantree-ensemble-on-amazon-ca",
+      "name": "Avantree Ensemble on Amazon.ca",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B08629PFFQ",
+      "kind": "product",
+      "asin": "B08629PFFQ",
+      "price": null,
+      "used_in": [
+        "blog/best-hearing-aids-canada.html"
+      ]
+    },
+    {
       "id": "ca-blink-battery-doorbell-2k",
       "name": "Blink Battery Doorbell 2K+",
       "country": "ca",
@@ -273,6 +297,18 @@
       "price": null,
       "used_in": [
         "blog/best-video-doorbells-for-seniors-canada.html"
+      ]
+    },
+    {
+      "id": "ca-ezy-dose-dri-eze-on-amazon-ca",
+      "name": "Ezy Dose Dri-Eze on Amazon.ca",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B000NJZKNA",
+      "kind": "product",
+      "asin": "B000NJZKNA",
+      "price": null,
+      "used_in": [
+        "blog/best-hearing-aids-canada.html"
       ]
     },
     {
@@ -383,6 +419,7 @@
       "price": null,
       "used_in": [
         "blog/best-gps-trackers-for-seniors-canada.html",
+        "blog/best-medical-alert-systems-canada.html",
         "blog/best-smartwatches-for-seniors-canada.html"
       ]
     },
@@ -435,6 +472,18 @@
       ]
     },
     {
+      "id": "ca-paj-gps-tracker-with-sos-button-easy-finder-4g",
+      "name": "PAJ GPS Tracker with SOS Button (EASY Finder 4G)",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0DT4Z2W58",
+      "kind": "product",
+      "asin": "B0DT4Z2W58",
+      "price": null,
+      "used_in": [
+        "blog/best-gps-trackers-for-seniors-canada.html"
+      ]
+    },
+    {
       "id": "ca-panasonic-kx-tgm470w-amplified-cordless-phone",
       "name": "Panasonic KX-TGM470W Amplified Cordless Phone",
       "country": "ca",
@@ -444,6 +493,18 @@
       "price": null,
       "used_in": [
         "blog/best-cordless-phones-for-seniors-canada.html"
+      ]
+    },
+    {
+      "id": "ca-ring-alarm-8-piece-kit",
+      "name": "Ring Alarm 8-Piece Kit",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B07ZPMDF1M",
+      "kind": "product",
+      "asin": "B07ZPMDF1M",
+      "price": null,
+      "used_in": [
+        "blog/best-home-security-for-seniors-canada.html"
       ]
     },
     {
@@ -533,6 +594,18 @@
       ]
     },
     {
+      "id": "ca-senior-protection-home-protect",
+      "name": "Senior Protection Home Protect",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0CDQQQ66N",
+      "kind": "product",
+      "asin": "B0CDQQQ66N",
+      "price": null,
+      "used_in": [
+        "blog/best-medical-alert-systems-canada.html"
+      ]
+    },
+    {
       "id": "ca-senior-protection-on-the-go-pro-pendant",
       "name": "Senior Protection On-The-Go Pro Pendant",
       "country": "ca",
@@ -542,6 +615,18 @@
       "price": null,
       "used_in": [
         "blog/best-gps-trackers-for-seniors-canada.html"
+      ]
+    },
+    {
+      "id": "ca-sennheiser-rs-120-w-on-amazon-ca",
+      "name": "Sennheiser RS 120-W on Amazon.ca",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0B7P9R373",
+      "kind": "product",
+      "asin": "B0B7P9R373",
+      "price": null,
+      "used_in": [
+        "blog/best-hearing-aids-canada.html"
       ]
     },
     {
@@ -589,7 +674,8 @@
       "asin": "B07TB4RKT9",
       "price": null,
       "used_in": [
-        "blog/best-cordless-phones-for-seniors-canada.html"
+        "blog/best-cordless-phones-for-seniors-canada.html",
+        "blog/best-hearing-aids-canada.html"
       ]
     },
     {
@@ -614,6 +700,18 @@
       "price": null,
       "used_in": [
         "blog/best-laptops-for-seniors.html"
+      ]
+    },
+    {
+      "id": "com-adt-blu-starter-kit",
+      "name": "ADT Blu Starter Kit",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B0GQNT6SD7",
+      "kind": "product",
+      "asin": "B0GQNT6SD7",
+      "price": null,
+      "used_in": [
+        "blog/best-home-security-for-seniors.html"
       ]
     },
     {
@@ -824,6 +922,18 @@
       ]
     },
     {
+      "id": "com-angelsense-gps-tracker",
+      "name": "AngelSense GPS Tracker",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B08211HC64",
+      "kind": "product",
+      "asin": "B08211HC64",
+      "price": null,
+      "used_in": [
+        "blog/best-gps-trackers-for-seniors.html"
+      ]
+    },
+    {
       "id": "com-apple-airtag-2nd-generation-1-pack",
       "name": "Apple AirTag (2nd generation), 1 pack",
       "country": "us",
@@ -911,6 +1021,7 @@
       "price": null,
       "used_in": [
         "blog/best-medical-alert-systems.html",
+        "blog/best-smartwatches-for-seniors.html",
         "blog/black-friday-deals-for-seniors.html",
         "blog/jitterbug-vs-iphone-for-seniors.html",
         "blog/medical-alert-no-monthly-fee.html",
@@ -1128,14 +1239,15 @@
       ]
     },
     {
-      "id": "com-bay-alarm-medical-sos-mobile-gps",
-      "name": "Bay Alarm Medical SOS Mobile GPS",
+      "id": "com-bay-alarm-medical-sos-micro",
+      "name": "Bay Alarm Medical SOS Micro",
       "country": "us",
-      "url": "https://www.amazon.com/dp/B0C4QTKR83",
+      "url": "https://www.amazon.com/dp/B0DJ1YW9JZ",
       "kind": "product",
-      "asin": "B0C4QTKR83",
+      "asin": "B0DJ1YW9JZ",
       "price": null,
       "used_in": [
+        "blog/best-medical-alert-systems.html",
         "blog/medical-alert-no-monthly-fee.html",
         "gift-guides/safety-tech-for-elderly-parents-who-live-alone.html"
       ]
@@ -1228,6 +1340,18 @@
       ]
     },
     {
+      "id": "com-cove-6-piece-home-security-system",
+      "name": "Cove 6-Piece Home Security System",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B0GXCGWVRF",
+      "kind": "product",
+      "asin": "B0GXCGWVRF",
+      "price": null,
+      "used_in": [
+        "blog/best-home-security-for-seniors.html"
+      ]
+    },
+    {
       "id": "com-e-pill-medsmart-voice",
       "name": "e-Pill MedSmart Voice",
       "country": "us",
@@ -1273,6 +1397,18 @@
       "price": null,
       "used_in": [
         "gift-guides/safety-tech-for-elderly-parents-who-live-alone.html"
+      ]
+    },
+    {
+      "id": "com-eufy-security-7-piece-alarm-kit",
+      "name": "eufy Security 7-Piece Alarm Kit",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B0H92H3HFR",
+      "kind": "product",
+      "asin": "B0H92H3HFR",
+      "price": null,
+      "used_in": [
+        "blog/best-home-security-for-seniors.html"
       ]
     },
     {
@@ -1584,6 +1720,18 @@
       ]
     },
     {
+      "id": "com-livefine-wifi-automatic-pill-dispenser",
+      "name": "LiveFine WiFi Automatic Pill Dispenser",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B09DMY6HCM",
+      "kind": "product",
+      "asin": "B09DMY6HCM",
+      "price": null,
+      "used_in": [
+        "blog/best-pill-organizers-for-seniors.html"
+      ]
+    },
+    {
       "id": "com-lively-mobile2",
       "name": "Lively Mobile2",
       "country": "us",
@@ -1631,6 +1779,18 @@
       "price": null,
       "used_in": [
         "blog/best-pill-organizers-for-seniors.html"
+      ]
+    },
+    {
+      "id": "com-medical-guardian-mghome-cellular",
+      "name": "Medical Guardian MGHome Cellular",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B0BYTGR5V6",
+      "kind": "product",
+      "asin": "B0BYTGR5V6",
+      "price": "$34.95/mo",
+      "used_in": [
+        "blog/best-medical-alert-systems.html"
       ]
     },
     {
@@ -1813,6 +1973,19 @@
       "price": null,
       "used_in": [
         "blog/best-large-button-keyboards-for-seniors.html"
+      ]
+    },
+    {
+      "id": "com-safety-medical-alert-connected-caregiver",
+      "name": "Safety+ Medical Alert (Connected Caregiver)",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B0D1LSD2D3",
+      "kind": "product",
+      "asin": "B0D1LSD2D3",
+      "price": "$40/mo",
+      "used_in": [
+        "blog/best-medical-alert-systems.html",
+        "blog/medical-alert-no-monthly-fee.html"
       ]
     },
     {

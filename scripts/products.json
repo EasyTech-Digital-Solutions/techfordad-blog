@@ -19,9 +19,9 @@
         "check_url": "https://www.apple.com/apple-watch/"
       },
       {
-        "name": "Medical Alert Classic",
-        "price": "$29.95/mo",
-        "check_url": "https://www.medicalalert.com"
+        "name": "Safety+ Medical Alert (Connected Caregiver)",
+        "price": "$40/mo",
+        "check_url": "https://myconnectedcaregiver.com/"
       }
     ]
   },
@@ -46,9 +46,9 @@
         "check_url": "https://www.apple.com/apple-watch/"
       },
       {
-        "name": "Medical Alert Classic",
-        "price": "$29.95/mo",
-        "check_url": "https://www.medicalalert.com"
+        "name": "Safety+ Medical Alert (Connected Caregiver)",
+        "price": "$40/mo",
+        "check_url": "https://myconnectedcaregiver.com/"
       },
       {
         "name": "Lively Mobile2",
@@ -300,13 +300,13 @@
         "check_url": "https://ring.com/plans"
       },
       {
-        "name": "ADT Monitoring Plan",
-        "price": "$49.99/mo",
-        "check_url": "https://www.adt.com"
+        "name": "ADT Blu 24/7 monitoring plan",
+        "price": "$24.99/mo",
+        "check_url": "https://www.adt.com/blu/shop/security-starter-kit"
       },
       {
-        "name": "Cove Basic Monitoring",
-        "price": "$0.67 a day",
+        "name": "Cove 6-Piece kit (Amazon)",
+        "price": "$80",
         "check_url": "https://www.covesmart.com"
       }
     ]
