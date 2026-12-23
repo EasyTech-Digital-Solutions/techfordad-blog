@@ -20,6 +20,7 @@ SITE = "https://www.techfordad.com"
 
 # (US file, Canada file) in blog/
 PAIRS = [
+    ("best-alexa-devices-for-seniors.html", "best-alexa-devices-for-seniors-canada.html"),
     ("best-blood-pressure-monitors-for-seniors.html", "best-blood-pressure-monitors-canada.html"),
     ("best-cell-phones-for-seniors.html", "best-cell-phones-for-seniors-canada.html"),
     ("best-cordless-phones-for-seniors.html", "best-cordless-phones-for-seniors-canada.html"),

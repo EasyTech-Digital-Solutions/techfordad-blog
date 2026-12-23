@@ -30,6 +30,18 @@
       ]
     },
     {
+      "id": "ca-adjustable-stand",
+      "name": "Adjustable Stand",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0DTXNR51W",
+      "kind": "product",
+      "asin": "B0DTXNR51W",
+      "price": null,
+      "used_in": [
+        "blog/best-alexa-devices-for-seniors-canada.html"
+      ]
+    },
+    {
       "id": "ca-amazon-alexa-tablet-8",
       "name": "Amazon Alexa Tablet 8",
       "country": "ca",
@@ -40,6 +52,66 @@
       "used_in": [
         "blog/best-tablets-for-seniors-canada.html",
         "blog/black-friday-deals-for-seniors-canada.html"
+      ]
+    },
+    {
+      "id": "ca-amazon-echo-dot-max",
+      "name": "Amazon Echo Dot Max",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0D6SX8VLQ",
+      "kind": "product",
+      "asin": "B0D6SX8VLQ",
+      "price": null,
+      "used_in": [
+        "blog/best-alexa-devices-for-seniors-canada.html"
+      ]
+    },
+    {
+      "id": "ca-amazon-echo-dot-newest-model",
+      "name": "Amazon Echo Dot (newest model)",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0FXN2JWST",
+      "kind": "product",
+      "asin": "B0FXN2JWST",
+      "price": null,
+      "used_in": [
+        "blog/best-alexa-devices-for-seniors-canada.html"
+      ]
+    },
+    {
+      "id": "ca-amazon-echo-show-11-2025",
+      "name": "Amazon Echo Show 11 (2025)",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0DC91H3JK",
+      "kind": "product",
+      "asin": "B0DC91H3JK",
+      "price": null,
+      "used_in": [
+        "blog/best-alexa-devices-for-seniors-canada.html"
+      ]
+    },
+    {
+      "id": "ca-amazon-echo-show-8-2025",
+      "name": "Amazon Echo Show 8 (2025)",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0DC93K4NW",
+      "kind": "product",
+      "asin": "B0DC93K4NW",
+      "price": null,
+      "used_in": [
+        "blog/best-alexa-devices-for-seniors-canada.html"
+      ]
+    },
+    {
+      "id": "ca-amazon-echo-spot-2024",
+      "name": "Amazon Echo Spot (2024)",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0BFC7WQ6R",
+      "kind": "product",
+      "asin": "B0BFC7WQ6R",
+      "price": null,
+      "used_in": [
+        "blog/best-alexa-devices-for-seniors-canada.html"
       ]
     },
     {
@@ -309,6 +381,30 @@
       "price": null,
       "used_in": [
         "blog/best-cell-phones-for-seniors-canada.html"
+      ]
+    },
+    {
+      "id": "ca-echo-dot-5th-gen",
+      "name": "Echo Dot (5th gen)",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B09B8V1LZ3",
+      "kind": "product",
+      "asin": "B09B8V1LZ3",
+      "price": null,
+      "used_in": [
+        "blog/best-alexa-devices-for-seniors-canada.html"
+      ]
+    },
+    {
+      "id": "ca-echo-show-5",
+      "name": "Echo Show 5",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B09B2SBHQK",
+      "kind": "product",
+      "asin": "B09B2SBHQK",
+      "price": null,
+      "used_in": [
+        "blog/best-alexa-devices-for-seniors-canada.html"
       ]
     },
     {
