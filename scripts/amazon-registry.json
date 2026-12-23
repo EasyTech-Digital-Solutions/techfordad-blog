@@ -145,9 +145,9 @@
       "id": "ca-apple-iphone-16-128gb-unlocked",
       "name": "Apple iPhone 16 (128GB, Unlocked)",
       "country": "ca",
-      "url": "https://www.amazon.ca/s?k=iPhone+16+unlocked",
-      "kind": "search",
-      "asin": null,
+      "url": "https://www.amazon.ca/dp/B0DHJH2GZL",
+      "kind": "product",
+      "asin": "B0DHJH2GZL",
       "price": null,
       "used_in": [
         "blog/best-cell-phones-for-seniors-canada.html"
@@ -752,6 +752,18 @@
       ]
     },
     {
+      "id": "com-amazon-adjustable-stand",
+      "name": "Amazon Adjustable Stand",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B0DTXNR51W",
+      "kind": "product",
+      "asin": "B0DTXNR51W",
+      "price": null,
+      "used_in": [
+        "blog/best-alexa-devices-for-seniors.html"
+      ]
+    },
+    {
       "id": "com-amazon-alexa-emergency-assist",
       "name": "Amazon Alexa Emergency Assist",
       "country": "us",
@@ -922,6 +934,18 @@
       ]
     },
     {
+      "id": "com-amazon-smart-plug",
+      "name": "Amazon Smart Plug",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B089DR29T6",
+      "kind": "product",
+      "asin": "B089DR29T6",
+      "price": null,
+      "used_in": [
+        "blog/best-alexa-devices-for-seniors.html"
+      ]
+    },
+    {
       "id": "com-american-lifetime-dementia-clock",
       "name": "American Lifetime dementia clock",
       "country": "us",
@@ -1014,9 +1038,9 @@
       "id": "com-apple-iphone-17e",
       "name": "Apple iPhone 17e",
       "country": "us",
-      "url": "https://www.amazon.com/s?k=Apple+iPhone+17e",
-      "kind": "search",
-      "asin": null,
+      "url": "https://www.amazon.com/dp/B0GWN52GC4",
+      "kind": "product",
+      "asin": "B0GWN52GC4",
       "price": "$699",
       "used_in": [
         "blog/best-cell-phones-for-seniors.html",
@@ -1373,6 +1397,18 @@
       "price": null,
       "used_in": [
         "blog/best-home-security-for-seniors.html"
+      ]
+    },
+    {
+      "id": "com-crossbody-phone-lanyard",
+      "name": "crossbody phone lanyard",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B0GL1R7PT1",
+      "kind": "product",
+      "asin": "B0GL1R7PT1",
+      "price": null,
+      "used_in": [
+        "blog/best-cell-phones-for-seniors.html"
       ]
     },
     {
@@ -2112,6 +2148,18 @@
       ]
     },
     {
+      "id": "com-small-d-ring-cuff-hem-cs24-b-7-to-9-inches",
+      "name": "Small D-Ring Cuff (HEM-CS24-B, 7 to 9 inches)",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B084LKVPFZ",
+      "kind": "product",
+      "asin": "B084LKVPFZ",
+      "price": null,
+      "used_in": [
+        "blog/best-blood-pressure-monitors-for-seniors.html"
+      ]
+    },
+    {
       "id": "com-stylus-pen",
       "name": "Stylus Pen",
       "country": "us",
@@ -2218,6 +2266,18 @@
       "price": null,
       "used_in": [
         "blog/best-cordless-phones-for-seniors.html"
+      ]
+    },
+    {
+      "id": "com-wall-mount-key-lock-box",
+      "name": "wall-mount key lock box",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B0002YP1UI",
+      "kind": "product",
+      "asin": "B0002YP1UI",
+      "price": null,
+      "used_in": [
+        "blog/best-medical-alert-systems.html"
       ]
     },
     {
