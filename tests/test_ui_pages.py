@@ -110,6 +110,12 @@ def test_membership_offers_are_complete(page, viewport, report):
         assert not small, f"offer buttons under 44px: {small}"
 
 
+def test_membership_offers_are_hidden(page, viewport, report):
+    """The Prime / Audible / Music / Kindle Unlimited boxes are hidden site-wide (owner's decision, 2026-12-22):
+    they took about half of the Amazon clicks in 2026 and earned $0. Remove this test if they are brought back."""
+    assert report["perk"]["visible"] == 0, f"{report['perk']['visible']} membership box(es) visible"
+
+
 def test_articles_are_two_columns_on_desktop_and_stacked_on_phones(page, viewport, report):
     """The sidebar sits beside the article on desktop and drops below it on a phone."""
     if P.kind(page) not in {"article-us", "article-ca"}:

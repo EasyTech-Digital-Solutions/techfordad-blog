@@ -73,6 +73,7 @@
     cta: $$('.perk-cta').length,
     tips: $$('.perk-line').length,
     cardNotes: $$('.card-perk').length,
+    visible: $$('.perk-note, .perk-cta, .perk-line, .card-perk').filter((e) => e.getClientRects().length > 0).length,
     buttons: $$('.perk-btn').map((b) => ({ href: b.href, text: b.textContent.trim(), h: Math.round(b.getBoundingClientRect().height) })),
   };
 
