@@ -94,6 +94,18 @@
       ]
     },
     {
+      "id": "ca-apple-airpods-pro-3",
+      "name": "Apple AirPods Pro 3",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0FQG8RW95",
+      "kind": "product",
+      "asin": "B0FQG8RW95",
+      "price": null,
+      "used_in": [
+        "blog/best-hearing-aids-canada.html"
+      ]
+    },
+    {
       "id": "ca-apple-airtag-2nd-generation-4-pack",
       "name": "Apple AirTag (2nd Generation) 4-Pack",
       "country": "ca",
