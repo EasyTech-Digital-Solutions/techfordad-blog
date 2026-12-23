@@ -536,6 +536,12 @@
       "price": "Sold through audiologists only; no manufacturer list price published",
       "verified": "2026-09-30"
     },
+    "Apple AirPods Pro 3 (Canada)": {
+      "method": "fetch",
+      "url": "https://www.apple.com/ca/shop/buy-airpods/airpods-pro-3",
+      "price": "$329.00 CAD at Apple Canada; $243.00 at Amazon.ca on 2026-12-21 (sale)",
+      "verified": "2026-12-21"
+    },
     "VTech SN5147 Amplified Cordless Phone": {
       "method": "news",
       "url": "https://www.vtechphones.com/",
