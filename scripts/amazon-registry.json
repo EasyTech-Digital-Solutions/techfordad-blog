@@ -288,6 +288,18 @@
       ]
     },
     {
+      "id": "ca-crossbody-phone-lanyard",
+      "name": "crossbody phone lanyard",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0GL1R7PT1",
+      "kind": "product",
+      "asin": "B0GL1R7PT1",
+      "price": null,
+      "used_in": [
+        "blog/best-cell-phones-for-seniors-canada.html"
+      ]
+    },
+    {
       "id": "ca-eufy-security-5-piece-home-alarm-kit",
       "name": "eufy Security 5-Piece Home Alarm Kit",
       "country": "ca",
@@ -569,6 +581,18 @@
       ]
     },
     {
+      "id": "ca-ring-chime",
+      "name": "Ring Chime",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0FBC9VXHH",
+      "kind": "product",
+      "asin": "B0FBC9VXHH",
+      "price": null,
+      "used_in": [
+        "blog/best-video-doorbells-for-seniors-canada.html"
+      ]
+    },
+    {
       "id": "ca-samsung-galaxy-a17-5g-128gb-unlocked",
       "name": "Samsung Galaxy A17 5G (128GB, Unlocked)",
       "country": "ca",
@@ -654,6 +678,18 @@
       ]
     },
     {
+      "id": "ca-sleepcover",
+      "name": "SleepCover",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0F4H9J429",
+      "kind": "product",
+      "asin": "B0F4H9J429",
+      "price": null,
+      "used_in": [
+        "blog/best-e-readers-for-seniors-canada.html"
+      ]
+    },
+    {
       "id": "ca-smartwatch-for-seniors",
       "name": "smartwatch for seniors",
       "country": "ca",
@@ -663,6 +699,18 @@
       "price": null,
       "used_in": [
         "blog/best-smartwatches-for-seniors-canada.html"
+      ]
+    },
+    {
+      "id": "ca-tablet-stand",
+      "name": "tablet stand",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B06XDK5H2S",
+      "kind": "product",
+      "asin": "B06XDK5H2S",
+      "price": null,
+      "used_in": [
+        "blog/best-tablets-for-seniors-canada.html"
       ]
     },
     {
@@ -712,6 +760,18 @@
       "price": null,
       "used_in": [
         "blog/best-cordless-phones-for-seniors-canada.html"
+      ]
+    },
+    {
+      "id": "ca-wall-mount-key-lock-box",
+      "name": "wall-mount key lock box",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0002YP1UI",
+      "kind": "product",
+      "asin": "B0002YP1UI",
+      "price": null,
+      "used_in": [
+        "blog/best-medical-alert-systems-canada.html"
       ]
     },
     {
