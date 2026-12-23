@@ -630,11 +630,10 @@
       "verified": "2026-09-30"
     },
     "AngelSense Guardian Kit (Canada)": {
-      "method": "news",
-      "url": "https://gpsdad.com/reviews/angelsense-review-2026/",
-      "price": "Device ~$229 USD one-time; plans $39.99-$64.99/mo USD (US pricing found; CAD-specific not confirmed)",
-      "verified": "2026-09-30",
-      "note": "Site's CAD figures are plausible after currency conversion but not directly sourced."
+      "method": "fetch",
+      "url": "https://www.amazon.ca/dp/B08211HC64",
+      "price": "Device $69 CAD on Amazon.ca; $59.99/mo on AngelSense's Canada help page, $79.99/mo on the listing with a 1-year contract",
+      "verified": "2026-12-21"
     },
     "SMPL Simple TV Remote": {
       "method": "news",
@@ -1021,6 +1020,73 @@
       "url": "https://www.bgr.com/2226551/is-a-samsung-galaxy-ring-worth-it-in-2026/",
       "price": "$399 list (Amazon $399.99 Jul 2026)",
       "verified": "2026-10-19"
+    },
+    "Bay Alarm Medical SOS Micro": {
+      "method": "news",
+      "url": "https://camelcamelcamel.com/product/B0DJ1YW9JZ",
+      "price": "Device about $109; plan $34.95/mo, fall detection +$10/mo (bayalarmmedical.com/pricing)",
+      "verified": "2026-12-21",
+      "note": "Replaces the SOS All-In-One 2 (sold only by Bay Alarm) and the SOS Mobile GPS (out of stock on Amazon)."
+    },
+    "Safety+ Medical Alert (Connected Caregiver)": {
+      "method": "fetch",
+      "url": "https://myconnectedcaregiver.com/",
+      "price": "$40/mo with fall detection; device about $39.99 on Amazon (B0D1LSD2D3) with first month included",
+      "verified": "2026-12-21",
+      "note": "Terms page: 6-month minimum when no term is specified."
+    },
+    "ADT Blu Starter Kit": {
+      "method": "news",
+      "url": "https://camelcamelcamel.com/product/B0GQNT6SD7",
+      "price": "About $180 (list $249); plans $14.99/mo self-monitored, $24.99/mo 24/7",
+      "verified": "2026-12-21",
+      "note": "Amazon price moves a lot; last price seen dated 2026-11-08."
+    },
+    "eufy Security Essential Alarm System, 7-Piece": {
+      "method": "news",
+      "url": "https://camelcamelcamel.com/product/B0H92H3HFR",
+      "price": "About $250",
+      "verified": "2026-12-21",
+      "note": "No monthly fee; no professional monitoring."
+    },
+    "Cove 6-Piece Home Security System": {
+      "method": "news",
+      "url": "https://camelcamelcamel.com/product/B0GXCGWVRF",
+      "price": "About $80 with 3 months of monitoring; then about $20 to $27.99/mo",
+      "verified": "2026-12-21",
+      "note": "Last Amazon price seen dated 2026-11-08."
+    },
+    "LiveFine WiFi Automatic Pill Dispenser": {
+      "method": "news",
+      "url": "https://camelcamelcamel.com/product/B09DMY6HCM",
+      "price": "About $99.99, one-time",
+      "verified": "2026-12-21",
+      "note": "Replaces Hero as the #1 card."
+    },
+    "Senior Protection Home Protect (Canada)": {
+      "method": "fetch",
+      "url": "https://seniorprotection.ca/lte-home-protect/",
+      "price": "Device $64.99 CAD on Amazon.ca (B0CDQQQ66N); $44.99 CAD/mo on a 2-year term",
+      "verified": "2026-12-21"
+    },
+    "Google Pixel Watch 5 41mm Wi-Fi (Canada)": {
+      "method": "fetch",
+      "url": "https://store.google.com/ca/product/pixel_watch_5?hl=en-CA",
+      "price": "$479.99 CAD (regular $549.99) on Google Store Canada and Amazon.ca (B0H7X25DRT)",
+      "verified": "2026-12-21"
+    },
+    "PAJ GPS EASY Finder 4G (Canada)": {
+      "method": "fetch",
+      "url": "https://www.amazon.ca/dp/B0DT4Z2W58",
+      "price": "Device $54.99 CAD; plans from $7.50 CAD/mo",
+      "verified": "2026-12-21"
+    },
+    "Hearing add-ons (Canada): Sennheiser RS 120-W, Avantree Ensemble, VTech SN5127, Ezy Dose Dri-Eze": {
+      "method": "fetch",
+      "url": "https://www.amazon.ca/dp/B0B7P9R373",
+      "price": "$129.95 / $127.99 / $99.99 / $15.81 CAD",
+      "verified": "2026-12-20",
+      "note": "Other listings: B08629PFFQ, B07TB4RKT9, B000NJZKNA."
     }
   }
 }

@@ -28,8 +28,8 @@ PAGES = {
     "blog/best-tablets-for-seniors-canada.html": ("ca", ["ipad", "ipad-air", "samsung-tab-a11-plus", "lenovo-tab", "alexa-tablet-8"]),
     "blog/best-cell-phones-for-seniors.html": ("us", ["jitterbug", "iphone-se", "jitterbug-smart", "doro", "galaxy"]),
     "blog/best-cell-phones-for-seniors-canada.html": ("ca", ["iphone16", "samsung-a36", "samsung-a16", "doro", "artfone"]),
-    "blog/best-medical-alert-systems.html": ("us", ["best-overall", "best-value", "best-mobile", "best-apple", "best-budget"]),
-    "blog/best-medical-alert-systems-canada.html": ("ca", ["medicalert", "telus", "lifeline", "apple-watch"]),
+    "blog/best-medical-alert-systems.html": ("us", ["best-overall", "best-value", "best-mobile", "best-apple", "fall-included"]),
+    "blog/best-medical-alert-systems-canada.html": ("ca", ["medicalert", "telus", "lifeline", "senior-protection", "apple-watch", "pixel-watch"]),
     "blog/best-e-readers-for-seniors.html": ("us", ["best-overall", "best-arthritis", "best-large-screen", "best-budget", "best-library"]),
     "blog/best-e-readers-for-seniors-canada.html": ("ca", ["kobo-clara-bw", "kobo-libra-colour", "kindle-paperwhite", "kobo-clara-colour"]),
     # US pages with a Quick Picks list
@@ -37,7 +37,7 @@ PAGES = {
     "blog/best-blood-pressure-monitors-for-seniors.html": ("us", ["omron-platinum", "omron-gold", "withings", "omron-3series", "greater-goods"]),
     "blog/best-cordless-phones-for-seniors.html": ("us", ["best-overall", "best-hearing", "best-multi", "best-severe", "best-budget"]),
     "blog/best-gps-trackers-for-seniors.html": ("us", ["best-memory-care", "best-wearable", "best-budget", "best-iphone", "best-vehicle"]),
-    "blog/best-home-security-for-seniors.html": ("us", ["best-overall", "best-no-contract", "best-full-service", "best-aging-in-place", "best-budget"]),
+    "blog/best-home-security-for-seniors.html": ("us", ["best-overall", "best-no-contract", "best-known-brand", "best-no-fee", "best-budget"]),
     "blog/best-pill-organizers-for-seniors.html": ("us", ["best-overall", "best-one-time", "best-memory-care", "best-complex", "best-budget"]),
     "blog/best-sleep-trackers-for-seniors.html": ("us", ["withings", "ozi", "garmin", "oura", "samsung"]),
     "blog/best-smartwatches-for-seniors.html": ("us", ["best-overall", "best-android", "best-battery", "best-monitored", "best-budget"]),
@@ -46,9 +46,9 @@ PAGES = {
     # Canada pages with a "Top Picks at a Glance" table
     "blog/best-blood-pressure-monitors-canada.html": ("ca", ["omron-10", "omron-3", "omron-gold", "ad-medical", "withings"]),
     "blog/best-cordless-phones-for-seniors-canada.html": ("ca", ["vtech", "panasonic", "clarity", "att", "budget"]),
-    "blog/best-gps-trackers-for-seniors-canada.html": ("ca", ["lifeline", "lil-tracker", "angelsense", "tracki", "telus"]),
+    "blog/best-gps-trackers-for-seniors-canada.html": ("ca", ["lifeline", "lil-tracker", "angelsense", "tracki", "paj"]),
     "blog/best-hearing-aids-canada.html": ("ca", ["phonak", "resound", "oticon", "costco", "airpods"]),
-    "blog/best-home-security-for-seniors-canada.html": ("ca", ["telus", "ring", "abode", "rogers", "local"]),
+    "blog/best-home-security-for-seniors-canada.html": ("ca", ["telus", "ring", "abode", "rogers", "ring-8-piece"]),
     "blog/best-smartwatches-for-seniors-canada.html": ("ca", ["apple-watch-series-12", "apple-watch-se", "samsung-galaxy-watch", "lifeline-smartwatch", "garmin-venu"]),
     "blog/best-video-doorbells-for-seniors-canada.html": ("ca", ["ring-battery", "ring-plus", "google-nest", "eufy", "arlo"]),
     "blog/black-friday-deals-for-seniors-canada.html": ("ca", ["medical-alert", "apple-watch-se", "airtag", "landairsea", "lenovo-tab", "fire-hd-8", "galaxy-tab", "ring-doorbell", "blink-doorbell", "blink-mini", "fire-tv-stick"]),
@@ -56,7 +56,7 @@ PAGES = {
     "blog/best-hearing-aids-for-seniors.html": ("us-insert", ["elehear", "jabra", "lexie", "audien", "eargo"]),
     "blog/best-smart-home-devices-for-seniors.html": ("us-insert", ["echo-show", "ring", "smart-lights", "thermostat", "alexa-together", "robot-vacuum", "smart-lock"]),
     "blog/jitterbug-vs-iphone-for-seniors.html": ("us-insert", ["jitterbug-flip3", "jitterbug-smart5", "iphone-se"]),
-    "blog/medical-alert-no-monthly-fee.html": ("us-insert", ["apple-watch", "lowest-fee", "lively", "bay-alarm"]),
+    "blog/medical-alert-no-monthly-fee.html": ("us-insert", ["apple-watch", "safety-plus", "lively", "bay-alarm"]),
 }
 HEADING = "Which One Should You Buy?"
 SIDEBAR_PICKS_RE = re.compile(r"<h3>(?:Quick Picks|Our Picks|Our Top Picks)</h3>")

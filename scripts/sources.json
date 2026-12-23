@@ -5,7 +5,9 @@
     "blog/best-medical-alert-systems.html": {
       "sources": [
         {"kind": "maker", "title": "Medical Guardian: MGHome Cellular", "url": "https://www.medicalguardian.com/medical-alert-systems/cellular-home-alert", "used_for": "Features, range, monitoring and the fall-detection add-on"},
-        {"kind": "maker", "title": "Bay Alarm Medical: SOS All-In-One 2", "url": "https://www.bayalarmmedical.com/medical-alert-system/sos-all-in-one-2/", "used_for": "Mobile GPS unit, battery life and fall detection"},
+        {"kind": "maker", "title": "Bay Alarm Medical: Pricing", "url": "https://www.bayalarmmedical.com/pricing/", "used_for": "Monthly plans and the fall-detection add-on"},
+        {"kind": "maker", "title": "Connected Caregiver: Safety+", "url": "https://myconnectedcaregiver.com/", "used_for": "The monthly price and what the Safety+ plan includes"},
+        {"kind": "maker", "title": "Connected Caregiver: Terms", "url": "https://myconnectedcaregiver.com/terms/", "used_for": "Minimum term, cancellation and refund rules"},
         {"kind": "maker", "title": "Lively: Mobile2 All-in-One Medical Alert", "url": "https://shop.lively.com/products/lively-mobile2-all-in-one-medical-alert", "used_for": "Mobile device features and the fall-detection add-on"},
         {"kind": "maker", "title": "Medical Alert", "url": "https://www.medicalalert.com/", "used_for": "The provider's own plans and equipment"},
         {"kind": "maker", "title": "Apple: Apple Watch SE", "url": "https://www.apple.com/apple-watch-se-3/", "used_for": "Watch features and models"},
@@ -20,11 +22,14 @@
     },
     "blog/best-medical-alert-systems-canada.html": {
       "sources": [
+        {"kind": "maker", "title": "Senior Protection: LTE Home Protect", "url": "https://seniorprotection.ca/lte-home-protect/", "used_for": "Features, fall detection and plan terms"},
         {"kind": "maker", "title": "MedicAlert Foundation Canada", "url": "https://www.medicalert.ca", "used_for": "Membership, medical ID and monitoring options"},
         {"kind": "maker", "title": "TELUS Health: Medical Alert (LivingWell Companion)", "url": "https://www.telus.com/en/personal-health/medical-alert-systems", "used_for": "Devices, fall detection and current plan pricing"},
         {"kind": "maker", "title": "Lifeline Canada", "url": "https://www.lifeline.ca/en/", "used_for": "Devices, monitoring and plans"},
         {"kind": "maker", "title": "Apple (Canada): Apple Watch SE", "url": "https://www.apple.com/ca/apple-watch-se-3/", "used_for": "Watch features and Canadian models"},
         {"kind": "maker", "title": "Apple Support (Canada): Use Fall Detection with Apple Watch", "url": "https://support.apple.com/en-ca/108896", "used_for": "How fall detection works and when it is on"},
+        {"kind": "maker", "title": "Google Pixel Watch Help: Safety features", "url": "https://support.google.com/googlepixelwatch/answer/12663810?hl=en-CA", "used_for": "Fall detection, supported countries and when the phone is needed"},
+        {"kind": "maker", "title": "Google Store (Canada): Pixel Watch 5", "url": "https://store.google.com/ca/product/pixel_watch_5?hl=en-CA", "used_for": "Canadian price, phone compatibility, battery life and water resistance"},
         {"kind": "official", "title": "Ontario: Assistive Devices Program", "url": "https://www.ontario.ca/page/assistive-devices-program", "used_for": "What the program covers; it does not fund medical alert systems"},
         {"kind": "official", "title": "British Columbia: Home and community care", "url": "https://www2.gov.bc.ca/gov/content/health/accessing-health-care/home-community-care", "used_for": "BC's home and community care services"},
         {"kind": "official", "title": "Alberta: Continuing care", "url": "https://www.alberta.ca/continuing-care", "used_for": "Alberta's continuing care programs"}
@@ -181,6 +186,7 @@
     },
     "blog/best-smartwatches-for-seniors.html": {
       "sources": [
+        {"kind": "maker", "title": "Apple: Apple Watch SE", "url": "https://www.apple.com/apple-watch-se-3/", "used_for": "Watch features, battery life and models"},
         {"kind": "maker", "title": "Apple: Introducing Apple Watch Series 12", "url": "https://www.apple.com/newsroom/2026/09/introducing-apple-watch-series-12-with-the-all-new-health-sensing-system/", "used_for": "Series 12 features, including the ECG app and Fall Detection"},
         {"kind": "maker", "title": "Apple Support: Use Fall Detection with Apple Watch", "url": "https://support.apple.com/en-us/108896", "used_for": "How fall detection works and when it is on"},
         {"kind": "maker", "title": "Apple Support: Heart health notifications", "url": "https://support.apple.com/en-us/120276", "used_for": "How irregular rhythm notifications work"},
@@ -263,6 +269,7 @@
     },
     "blog/best-pill-organizers-for-seniors.html": {
       "sources": [
+        {"kind": "maker", "title": "LiveFine: WiFi dispenser user guide (PDF)", "url": "https://m.media-amazon.com/images/I/B1QoK61e4AL.pdf", "used_for": "How the lock, dose rings, app alerts and backup batteries work"},
         {"kind": "maker", "title": "Hero: Pricing", "url": "https://herohealth.com/pricing/", "used_for": "Device and plan prices for the Hero dispenser"},
         {"kind": "maker", "title": "e-Pill: Medcenter Monthly Pill Organizer", "url": "https://www.epill.com/medcenter.html", "used_for": "List price and product details"},
         {"kind": "official", "title": "Medicare: What Part B covers", "url": "https://www.medicare.gov/providers-services/original-medicare/part-b", "used_for": "That Original Medicare Part B covers durable medical equipment"},
@@ -308,6 +315,8 @@
     },
     "blog/best-home-security-for-seniors.html": {
       "sources": [
+        {"kind": "maker", "title": "ADT Blu: Starter kit", "url": "https://www.adt.com/blu/shop/security-starter-kit", "used_for": "What is in the kit and the monitoring plans", "skip_verify": true},
+        {"kind": "maker", "title": "eufy: Security Essential Alarm System", "url": "https://www.eufy.com/products/e8203111", "used_for": "What is in the kit and how it alerts you", "skip_verify": true},
         {"kind": "maker", "title": "SimpliSafe: Home security systems", "url": "https://simplisafe.com/", "used_for": "Systems and monitoring plans SimpliSafe offers"},
         {"kind": "maker", "title": "Cove: Self-installed home security systems", "url": "https://www.covesmart.com/", "used_for": "Systems and 24/7 monitoring that Cove offers"},
         {"kind": "independent", "title": "Consumer Reports: Best home security systems", "url": "https://www.consumerreports.org/home-garden/home-security-systems/", "used_for": "An independent, ratings-based comparison of systems (full ratings need a subscription)", "skip_verify": true}
@@ -324,12 +333,14 @@
     },
     "blog/best-gps-trackers-for-seniors-canada.html": {
       "sources": [
+        {"kind": "maker", "title": "PAJ GPS: SIM card coverage", "url": "https://www.paj-gps.com/au/gps-tracker-sim-card-coverage-from-paj-gps", "used_for": "The countries where PAJ trackers work, including Canada"},
+        {"kind": "maker", "title": "AngelSense: Information for Canadian customers", "url": "https://www.angelsense.com/help/important-info-for-canadian-customers/", "used_for": "Canadian plan price and network", "skip_verify": true},
         {"kind": "authority", "title": "Alzheimer Society of Canada: Tracking devices", "url": "https://alzheimer.ca/en/help-information/im-caring-person-living-dementia/ensuring-safety-security/tracking-devices", "used_for": "Questions to ask before choosing a tracker, and the limits of any device"},
         {"kind": "maker", "title": "TELUS Health: Medical alert pendant (LivingWell Companion)", "url": "https://www.telus.com/en/personal-health/livingwell-companion", "used_for": "Features, monthly price and activation fee for the TELUS mobile pendant"},
         {"kind": "maker", "title": "Lifeline Canada: Medical alert systems", "url": "https://www.lifeline.ca/en/", "used_for": "The mobile On the Go system; Lifeline lists no price online"},
         {"kind": "maker", "title": "Tracki: GPS trackers", "url": "https://tracki.com/", "used_for": "Tracki device range and device prices"}
       ],
-      "note": "Lifeline gives pricing only by phone and AngelSense blocks scripted page checks, so confirm both with the company."
+      "note": "Lifeline and AngelSense prices differ between Amazon.ca and the companies, so confirm the plan price before you order."
     },
     "blog/jitterbug-vs-iphone-for-seniors.html": {
       "sources": [
