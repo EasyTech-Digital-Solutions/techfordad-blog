@@ -29,7 +29,7 @@ TOPICS = {
     "home-security": ("blog/best-home-security-for-seniors.html", "blog/best-home-security-for-seniors-canada.html", "Best Home Security for Seniors", "Best Home Security for Seniors in Canada", "Easy-to-use alarms and cameras for a parent living alone"),
     "doorbells": (None, "blog/best-video-doorbells-for-seniors-canada.html", None, "Best Video Doorbells for Seniors in Canada", "See who is at the door without getting up"),
     "smart-home": ("blog/best-smart-home-devices-for-seniors.html", None, "Best Smart Home Devices for Seniors", None, "Lights, plugs and sensors that make a home easier"),
-    "alexa": ("blog/best-alexa-devices-for-seniors.html", None, "Best Alexa Devices for Seniors", None, "Voice control, reminders and easy video calls"),
+    "alexa": ("blog/best-alexa-devices-for-seniors.html", "blog/best-alexa-devices-for-seniors-canada.html", "Best Alexa Devices for Seniors", "Best Alexa Devices for Seniors in Canada", "Voice control, reminders and easy video calls"),
     "fall": ("guides/fall-prevention-tech.html", "guides/fall-prevention-tech.html", "Fall Prevention Technology for Seniors", "Fall Prevention Technology for Seniors", "What technology can and cannot do about falls"),
     "safety-checklist": ("guides/home-safety-checklist.html", "guides/home-safety-checklist.html", "Home Safety Checklist for Seniors", "Home Safety Checklist for Seniors", "Room-by-room checks before you buy anything"),
     "cell-phones": ("blog/best-cell-phones-for-seniors.html", "blog/best-cell-phones-for-seniors-canada.html", "Best Cell Phones for Seniors", "Best Cell Phones for Seniors in Canada", "Simple phones and smartphones with big text and loud audio"),

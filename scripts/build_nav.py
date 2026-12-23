@@ -51,6 +51,7 @@ LABELS = {
     "best-cell-phone-plans-for-seniors-canada.html": "Cell phone plans",
     "best-cordless-phones-for-seniors-canada.html": "Cordless phones",
     "best-tablets-for-seniors-canada.html": "Tablets",
+    "best-alexa-devices-for-seniors-canada.html": "Alexa devices",
     "best-e-readers-for-seniors-canada.html": "E-readers",
     "best-smartwatches-for-seniors-canada.html": "Smartwatches",
     "best-gps-trackers-for-seniors-canada.html": "GPS trackers",

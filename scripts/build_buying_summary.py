@@ -34,6 +34,7 @@ PAGES = {
     "blog/best-e-readers-for-seniors-canada.html": ("ca", ["kobo-clara-bw", "kobo-libra-colour", "kindle-paperwhite", "kobo-clara-colour"]),
     # US pages with a Quick Picks list
     "blog/best-alexa-devices-for-seniors.html": ("us", ["echo-show-11", "echo-show-8", "echo-dot-max", "echo-dot", "echo-spot"]),
+    "blog/best-alexa-devices-for-seniors-canada.html": ("ca", ["echo-show-11", "echo-show-8", "echo-dot-max", "echo-dot", "echo-spot"]),
     "blog/best-blood-pressure-monitors-for-seniors.html": ("us", ["omron-platinum", "omron-gold", "withings", "omron-3series", "greater-goods"]),
     "blog/best-cordless-phones-for-seniors.html": ("us", ["best-overall", "best-hearing", "best-multi", "best-severe", "best-budget"]),
     "blog/best-gps-trackers-for-seniors.html": ("us", ["best-memory-care", "best-wearable", "best-budget", "best-iphone", "best-vehicle"]),
