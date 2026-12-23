@@ -6,6 +6,18 @@
   },
   "links": [
     {
+      "id": "ca-a-d-medical-ua-651cn",
+      "name": "A&D Medical UA-651CN",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B00LMVHH0C",
+      "kind": "product",
+      "asin": "B00LMVHH0C",
+      "price": null,
+      "used_in": [
+        "blog/best-blood-pressure-monitors-canada.html"
+      ]
+    },
+    {
       "id": "ca-a-d-medical-ua-767fam-multi-user",
       "name": "A&D Medical UA-767FAM Multi-User",
       "country": "ca",
@@ -421,6 +433,18 @@
       ]
     },
     {
+      "id": "ca-kobo-remote",
+      "name": "Kobo Remote",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0FW6TPV2D",
+      "kind": "product",
+      "asin": "B0FW6TPV2D",
+      "price": null,
+      "used_in": [
+        "blog/best-e-readers-for-seniors-canada.html"
+      ]
+    },
+    {
       "id": "ca-landairsea-54-gps-tracker",
       "name": "LandAirSea 54 GPS Tracker",
       "country": "ca",
@@ -457,6 +481,18 @@
         "blog/best-gps-trackers-for-seniors-canada.html",
         "blog/best-medical-alert-systems-canada.html",
         "blog/best-smartwatches-for-seniors-canada.html"
+      ]
+    },
+    {
+      "id": "ca-omron-bronze-bp5150",
+      "name": "Omron Bronze (BP5150)",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B0DD46HGC9",
+      "kind": "product",
+      "asin": "B0DD46HGC9",
+      "price": null,
+      "used_in": [
+        "blog/best-blood-pressure-monitors-canada.html"
       ]
     },
     {
@@ -726,6 +762,18 @@
       ]
     },
     {
+      "id": "ca-talking-dementia-clock",
+      "name": "talking dementia clock",
+      "country": "ca",
+      "url": "https://www.amazon.ca/dp/B08PQQVFNM",
+      "kind": "product",
+      "asin": "B08PQQVFNM",
+      "price": null,
+      "used_in": [
+        "blog/best-gps-trackers-for-seniors-canada.html"
+      ]
+    },
+    {
       "id": "ca-tracki-4g-mini-gps-tracker",
       "name": "Tracki 4G Mini GPS Tracker",
       "country": "ca",
@@ -809,6 +857,18 @@
       "used_in": [
         "gift-guides/tech-gifts-for-seniors-under-50.html",
         "gift-guides/tech-gifts-for-someone-with-dementia.html"
+      ]
+    },
+    {
+      "id": "com-all-new-kindle-paperwhite-cover",
+      "name": "All-New Kindle Paperwhite cover",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B0H6H9MM86",
+      "kind": "product",
+      "asin": "B0H6H9MM86",
+      "price": null,
+      "used_in": [
+        "blog/best-e-readers-for-seniors.html"
       ]
     },
     {
@@ -1173,6 +1233,18 @@
       ]
     },
     {
+      "id": "com-at-t-210",
+      "name": "AT&T 210",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B000050FZP",
+      "kind": "product",
+      "asin": "B000050FZP",
+      "price": null,
+      "used_in": [
+        "blog/best-cordless-phones-for-seniors.html"
+      ]
+    },
+    {
       "id": "com-at-t-cl82407-4-handset-system",
       "name": "AT&T CL82407 4-Handset System",
       "country": "us",
@@ -1246,6 +1318,18 @@
       "price": null,
       "used_in": [
         "gift-guides/gifts-for-elderly-parents-who-have-everything.html"
+      ]
+    },
+    {
+      "id": "com-auvon-arthritis-friendly-weekly-organizer",
+      "name": "AUVON arthritis-friendly weekly organizer",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B07794YMY7",
+      "kind": "product",
+      "asin": "B07794YMY7",
+      "price": null,
+      "used_in": [
+        "blog/best-pill-organizers-for-seniors.html"
       ]
     },
     {
@@ -1412,6 +1496,18 @@
       ]
     },
     {
+      "id": "com-caregiver-pager",
+      "name": "caregiver pager",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B09SPSK3V6",
+      "kind": "product",
+      "asin": "B09SPSK3V6",
+      "price": null,
+      "used_in": [
+        "blog/medical-alert-no-monthly-fee.html"
+      ]
+    },
+    {
       "id": "com-chipolo-pop",
       "name": "Chipolo POP",
       "country": "us",
@@ -1484,6 +1580,18 @@
       ]
     },
     {
+      "id": "com-echo-show-5",
+      "name": "Echo Show 5",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B09B2SBHQK",
+      "kind": "product",
+      "asin": "B09B2SBHQK",
+      "price": null,
+      "used_in": [
+        "blog/best-alexa-devices-for-seniors.html"
+      ]
+    },
+    {
       "id": "com-elehear-beyond-pro-otc-hearing-aid",
       "name": "ELEHEAR Beyond Pro OTC Hearing Aid",
       "country": "us",
@@ -1541,6 +1649,18 @@
       "price": null,
       "used_in": [
         "blog/best-video-doorbells-for-seniors.html"
+      ]
+    },
+    {
+      "id": "com-ezy-dose-weekly-am-pm-organizer",
+      "name": "Ezy Dose Weekly AM/PM organizer",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B001OK1YUA",
+      "kind": "product",
+      "asin": "B001OK1YUA",
+      "price": null,
+      "used_in": [
+        "blog/best-pill-organizers-for-seniors.html"
       ]
     },
     {
@@ -1687,6 +1807,18 @@
       "price": null,
       "used_in": [
         "blog/best-laptops-for-seniors.html"
+      ]
+    },
+    {
+      "id": "com-ihealth-track",
+      "name": "iHealth Track",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B01C5QS1T8",
+      "kind": "product",
+      "asin": "B01C5QS1T8",
+      "price": null,
+      "used_in": [
+        "blog/best-blood-pressure-monitors-for-seniors.html"
       ]
     },
     {
@@ -1975,6 +2107,18 @@
       ]
     },
     {
+      "id": "com-omron-iron",
+      "name": "Omron Iron",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B0DN5ZMQ51",
+      "kind": "product",
+      "asin": "B0DN5ZMQ51",
+      "price": null,
+      "used_in": [
+        "blog/best-blood-pressure-monitors-for-seniors.html"
+      ]
+    },
+    {
       "id": "com-omron-platinum-bp5465",
       "name": "Omron Platinum BP5465",
       "country": "us",
@@ -2020,6 +2164,18 @@
       "price": null,
       "used_in": [
         "blog/best-cordless-phones-for-seniors.html"
+      ]
+    },
+    {
+      "id": "com-pill-cutter",
+      "name": "pill cutter",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B001KYVO78",
+      "kind": "product",
+      "asin": "B001KYVO78",
+      "price": null,
+      "used_in": [
+        "blog/best-pill-organizers-for-seniors.html"
       ]
     },
     {
@@ -2254,6 +2410,18 @@
       "used_in": [
         "blog/best-tablets-for-seniors.html",
         "blog/black-friday-deals-for-seniors.html"
+      ]
+    },
+    {
+      "id": "com-tile-tracker",
+      "name": "Tile tracker",
+      "country": "us",
+      "url": "https://www.amazon.com/dp/B0D63657GY",
+      "kind": "product",
+      "asin": "B0D63657GY",
+      "price": null,
+      "used_in": [
+        "blog/best-gps-trackers-for-seniors.html"
       ]
     },
     {
