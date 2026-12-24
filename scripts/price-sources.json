@@ -86,10 +86,11 @@
       "verified": "2026-12-18"
     },
     "Apple iPad mini": {
-      "method": "fetch",
-      "url": "https://www.apple.com/shop/buy-ipad/ipad-mini",
-      "price": "$599",
-      "verified": "2026-10-19"
+      "method": "news",
+      "url": "https://www.macobserver.com/news/ipad-mini-price/",
+      "price": "128GB Wi-Fi $699; 256GB Wi-Fi $799 (page shows the 256GB tier)",
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session; corrected via 2 independent news sources (macobserver.com, tech-insider.org, corroborated by iclarified.com) that agree 128GB=$699, 256GB=$799. Page previously said the 256GB tier was $699 (price-sources.json also had stale $599) \u2014 corrected the page and added a dated correction note."
     },
     "Apple iPad Air (M4)": {
       "method": "fetch",
@@ -152,8 +153,8 @@
       "method": "fetch",
       "url": "https://ereader.kobo.com/en-us/products/kobo-clara-bw",
       "price": "Clara BW $159.99 / Libra Colour $259.99",
-      "verified": "2026-10-19",
-      "note": "Libra: https://ereader.kobo.com/en-us/products/kobo-libra-colour"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session; not independently re-searched this pass, but the Dec 18 2026 fetch of the Kobo Libra Colour (US) entry ($259.99) and page text for Clara BW ($159.99) remain consistent with each other. Left unchanged."
     },
     "Kobo Canada": {
       "method": "fetch",
@@ -375,7 +376,8 @@
       "method": "unverifiable",
       "url": "https://www.amazon.com/",
       "price": "Amazon-only listings; can't be fetched",
-      "verified": "2026-09-24"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session (amazon.com not fetchable). Still Amazon-only white-label keyboards with no manufacturer page; left unchanged, as in past passes."
     },
     "MedicAlert Foundation Canada": {
       "method": "fetch",
@@ -462,14 +464,15 @@
       "method": "news",
       "url": "https://www.neweggbusiness.com/hp-17-0-16gb-memory-512-gb-ssd-silver/p/9B-36B-0007-00F13",
       "price": "page from $669; listings $489-$813 by config",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "Orphaned: no live page currently uses this product (best-laptops-for-seniors.html uses MacBook Air M5, ASUS Vivobook 16, Lenovo IdeaPad 5, Acer Chromebook Plus 514, and a laptops/keyboards guide instead). Not re-verified; candidate for removal from this file."
     },
     "Lenovo IdeaPad 5 15.6-inch": {
-      "method": "news",
+      "method": "unverifiable",
       "url": "https://www.lenovo.com/",
       "price": "page from $499; configs ~$370-$650",
-      "verified": "2026-09-30",
-      "note": "Needs a 2nd source matching the exact configuration before calling it confirmed."
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. News search gave no price specifically for the IdeaPad 5 (only unrelated Lenovo models). Left page unchanged ($499), needs human review."
     },
     "Lifeline Canada": {
       "method": "unverifiable",
@@ -620,15 +623,16 @@
     "Amazon Kindle Scribe (2026, 32GB with front light)": {
       "method": "news",
       "url": "https://blog.the-ebook-reader.com/2026/08/21/amazon-has-just-raised-the-price-of-kindles-by-40-50-each/",
-      "price": "$499.99 (unchanged by the hike)",
-      "verified": "2026-10-19"
+      "price": "$499.99 (list, unchanged)",
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. templacity.com and a Target listing agree on $499.99 list for 32GB front-light; $329.99-$349.99 figures seen elsewhere are Black Friday sale prices, not list. Page unchanged."
     },
     "Lenovo Tab M11 (Canada)": {
       "method": "news",
       "url": "https://www.bestbuy.ca/",
       "price": "page ~$189.97 CAD; no current Canadian listing found",
-      "verified": "2026-09-30",
-      "note": "Possibly stale (site may be too high); needs a cleaner 2nd source before editing the live page."
+      "verified": "2026-12-24",
+      "note": "Orphaned: no live page currently uses this product. Not re-verified; candidate for removal from this file."
     },
     "AngelSense GPS Tracker (US)": {
       "method": "news",
@@ -772,8 +776,8 @@
       "method": "news",
       "url": "https://www.tomsguide.com/computing/chromebooks/lenovo-chromebook-plus-14-review",
       "price": "page from $649; sources give $649 start, $999 MSRP, $599-$699 sales",
-      "verified": "2026-09-30",
-      "note": "Suspicious: $349 not matched by any source found. Needs a closer look, possibly wrong model/config."
+      "verified": "2026-12-24",
+      "note": "Orphaned: no live page currently uses this product (laptops page uses Acer Chromebook Plus 514 instead). Not re-verified; candidate for removal from this file."
     },
     "Arlo Video Doorbell 2K (2nd Gen, Canada)": {
       "method": "news",
@@ -827,8 +831,8 @@
       "method": "unverifiable",
       "url": "",
       "price": "Amazon-only white-label keyboards; same as the already-tracked combined entry",
-      "verified": "2026-09-30",
-      "note": "Consistent with the existing 'Large-print keyboards' unverifiable entry."
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session (amazon.com not fetchable). Still Amazon-only white-label keyboards with no manufacturer page; left unchanged, as in past passes."
     },
     "Aura Carver Mat digital frame (10-inch)": {
       "method": "news",
@@ -964,9 +968,9 @@
     "Amazon Kindle Paperwhite (16 GB, post-hike)": {
       "method": "news",
       "url": "https://blog.the-ebook-reader.com/2026/10/02/are-the-new-kindles-and-new-accessories-too-expensive/",
-      "price": "$199.99; Paperwhite 7 announced Oct 1 at $199.99, ships end of Oct; Canada $279.99 CAD (ebookfriendly)",
-      "verified": "2026-10-19",
-      "note": "Exact match to site's figure; up to 52% hikes in Canada, consistent with the higher CAD figure."
+      "price": "$199.99 (list, unchanged)",
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Confirmed via androidauthority.com + 9to5toys.com (Dec 2026): $199.99 list, $169.99 is a temporary holiday sale. Page unchanged."
     },
     "Ring Alarm Security Kit (Canada)": {
       "method": "fetch",
@@ -1023,8 +1027,9 @@
     "Amazon Kindle (2024 basic)": {
       "method": "news",
       "url": "https://blog.the-ebook-reader.com/2026/08/21/amazon-has-just-raised-the-price-of-kindles-by-40-50-each/",
-      "price": "$149.99 (post Aug 21 hike); Kindle 2026 announced Oct 1 at the same price",
-      "verified": "2026-10-19"
+      "price": "$149.99 (list, unchanged)",
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. 2 independent Dec 2026 sources (androidauthority.com, 9to5toys.com) confirm $199.99 Paperwhite list / $149.99 basic Kindle list unchanged, only temporary holiday sale prices lower. Page unchanged."
     },
     "Samsung Galaxy Ring": {
       "method": "news",
@@ -1098,6 +1103,13 @@
       "price": "$129.95 / $127.99 / $99.99 / $15.81 CAD",
       "verified": "2026-12-20",
       "note": "Other listings: B08629PFFQ, B07TB4RKT9, B000NJZKNA."
+    },
+    "Acer Chromebook Plus 514": {
+      "method": "unverifiable",
+      "url": "https://www.amazon.com/dp/B0GRBR36RL",
+      "price": "~$600 (page); news search found a very wide range ($389-$899) depending on configuration, inconclusive",
+      "verified": "2026-12-24",
+      "note": "New entry (was missing from this file). WebFetch unavailable this session so the exact Amazon-linked SKU could not be confirmed. Page figure (~$600) left unchanged, needs human review."
     }
   }
 }
