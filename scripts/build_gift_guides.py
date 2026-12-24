@@ -17,14 +17,14 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "gift-guides")
 TAG = "techfordad-gifts-20"
-PRICE_DATE = "November 5, 2026"   # date prices were last checked; change with --checked, never by hand
-UPDATED_LABEL = "November 2026"    # shown as "Updated ..." on the pages; follows PRICE_DATE
+PRICE_DATE = "December 24, 2026"   # date prices were last checked; change with --checked, never by hand
+UPDATED_LABEL = "December 2026"    # shown as "Updated ..." on the pages; follows PRICE_DATE
 PUBLISHED = "2026-09-29"            # first publish date (structured data)
-MODIFIED = "2026-11-05"             # last modified date (structured data); follows PRICE_DATE
+MODIFIED = "2026-12-24"             # last modified date (structured data); follows PRICE_DATE
 SITE = "https://www.techfordad.com"
 
 
-SHORT_LABEL = "Nov 2026"            # short form used in price notes such as "(Amazon, checked Sep 2026)"
+SHORT_LABEL = "Dec 2026"            # short form used in price notes such as "(Amazon, checked Sep 2026)"
 
 
 def stamp(s):
