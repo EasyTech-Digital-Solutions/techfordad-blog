@@ -83,7 +83,7 @@ GUIDES = [
              "best": "Parents who read every day",
              "watch": "The 32GB Signature Edition costs more, about $199.99. Books need Wi-Fi to download."},
             {"name": "Avantree Ensemble TV headphones", "asin": "B08629PFFQ", "badge": "Hear the TV without turning it up",
-             "price": "about $98.99 (Amazon, checked Sep 2026)",
+             "price": "about $109.99 (Amazon, checked Dec 2026)",
              "why": "Wireless headphones on a charging dock, so one person can turn up the dialogue without blasting the room.",
              "best": "Parents who keep asking for the TV to be louder",
              "watch": "Check that your parent's TV has an optical or headphone output, or use Bluetooth on a compatible TV. It suits one listener at a time."},
