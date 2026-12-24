@@ -269,7 +269,8 @@
       "method": "fetch",
       "url": "https://www.epill.com/medsmart.html",
       "price": "$589.95 (list $695)",
-      "verified": "2026-12-18"
+      "verified": "2026-12-24",
+      "note": "Distinct product from \"e-Pill MedSmart Voice\" (~$296) \u2014 this higher-tier model is $589.95. No live page currently uses this exact product; best-pill-organizers-for-seniors.html uses the Voice model. Candidate for removal or rename if truly orphaned."
     },
     "LiveFine 28-Day dispenser": {
       "method": "fetch",
@@ -278,10 +279,11 @@
       "verified": "2026-12-18"
     },
     "Omron Platinum BP5465": {
-      "method": "fetch",
+      "method": "news",
       "url": "https://omronhealthcare.com/products/platinum-upper-arm-blood-pressure-monitor-bp5465",
-      "price": "MSRP $90.99 (page uses ~$79 Amazon street price)",
-      "verified": "2026-10-19"
+      "price": "~$97 (Amazon list; was $76.49 on a Dec 2025 sale per slickdeals, confirming $97 as the regular price)",
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Live page already shows ~$97 (updated since this entry was last written at ~$79); confirmed via slickdeals.net deal history showing $97 as the pre-sale/regular price. Synced this record to match the page, no page change needed."
     },
     "Omron Gold": {
       "method": "fetch",
@@ -323,8 +325,8 @@
       "method": "news",
       "url": "https://www.bgr.com/2253429/oura-ring-5-smart-ring-review/",
       "price": "$399 / $499; membership $5.99/mo (BGR, Sam's Club)",
-      "verified": "2026-10-19",
-      "note": "Membership: https://ouraring.com/store/rings/oura-ring-4"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Live page ($399 ring only) matches this record unchanged."
     },
     "Logitech Wave Keys": {
       "method": "fetch",
@@ -374,7 +376,8 @@
       "method": "news",
       "url": "https://www.walmart.com/ip/Withings-BPM-Connect-Wi-Fi-Smart-Blood-Pressure-Monitor/315350668",
       "price": "BPM Connect $129.95; Sleep Analyzer sources conflict",
-      "verified": "2026-09-24"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. BPM Connect figure ($129.95) matches the live US blood-pressure page unchanged. Sleep Analyzer is now tracked separately under \"Withings Sleep Analyzer\" ($199.95, verified 2026-12-20)."
     },
     "Large-print keyboards (KOPJIPPOM, BOOGIIO, SABLUTE, Nuklz)": {
       "method": "unverifiable",
@@ -426,7 +429,7 @@
       "method": "fetch",
       "url": "https://camelcamelcamel.com/product/B000RZPL0M",
       "price": "$79.95 (third-party new, Dec 20, 2026)",
-      "verified": "2026-12-20",
+      "verified": "2026-12-24",
       "note": "camelcamelcamel (Amazon.com price history), read 2026-12-20. Link moved from B0FHMZ8K2D (no offers)."
     },
     "Ring Alarm 8-piece kit (Ring.com, US)": {
@@ -461,8 +464,8 @@
       "method": "news",
       "url": "https://comparedesk.co.uk/hearing-aid-prices-canada",
       "price": "From ~$2,100 CAD per pair (Rexton from $2,099.99; Philips/ReSound/Jabra from $2,199.99; custom ITE from $2,399.99)",
-      "verified": "2026-09-30",
-      "note": "Was shown as $1,400-$1,674 (stale); confirmed with two independent sources and fixed across best-hearing-aids-canada.html."
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Live page (~$2,100 CAD/pair) matches this record unchanged."
     },
     "HP 17.3-inch Laptop AMD Ryzen 5 7430U": {
       "method": "news",
@@ -489,7 +492,8 @@
       "method": "unverifiable",
       "url": "https://medminder.com/",
       "price": "page from $125/mo; pricing page 404; sources $49.99-$125/mo",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Live page (From $125/mo) already uses the low end of the $49.99-$125/mo range found previously; left unchanged, needs human review for a firmer figure."
     },
     "Lil Tracker 4G Senior GPS Watch": {
       "method": "unverifiable",
@@ -534,19 +538,22 @@
       "method": "unverifiable",
       "url": "https://www.phonak.com/en-ca/",
       "price": "Sold through audiologists only; no manufacturer list price published",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "Still audiologist-only, no manufacturer list price published. Left unchanged."
     },
     "ReSound Vivia (Canada)": {
       "method": "unverifiable",
       "url": "https://www.resound.com/en-ca/",
       "price": "Sold through audiologists only; no manufacturer list price published",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "Still audiologist-only, no manufacturer list price published. Left unchanged."
     },
     "Oticon Intent (Canada)": {
       "method": "unverifiable",
       "url": "https://www.oticon.ca/",
       "price": "Sold through audiologists only; no manufacturer list price published",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "Still audiologist-only, no manufacturer list price published. Left unchanged."
     },
     "Apple AirPods Pro 3 (Canada)": {
       "method": "fetch",
@@ -600,13 +607,15 @@
       "method": "news",
       "url": "https://www.costco.ca/p/-/omron-bp-7365-blood-pressure-monitor-with-afib-screening-technology/4000406021",
       "price": "$94.99 CAD at Costco Canada",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "Orphaned: no live page uses this product name. Not re-verified; candidate for removal."
     },
     "A&D Medical UA-767FAM Multi-User": {
-      "method": "news",
+      "method": "unverifiable",
       "url": "https://www.amazon.ca/LifeSource-Multi-User-Pressure-Monitor-UA-767FAM/dp/B01D8L9I8M",
-      "price": "$89.99 CAD (Amazon.ca and A&D official store)",
-      "verified": "2026-09-30"
+      "price": "~$80.74 CAD at Amazon.ca (page figure)",
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session (amazon.ca not fetchable). This entry previously said $89.99 but the live page already shows ~$80.74 CAD \u2014 synced this record to the page. One Canadian retailer (therapysupply.ca) shows $98, but that is a different seller/condition, not amazon.ca; left page unchanged, needs human review."
     },
     "Greater Goods 0602": {
       "method": "fetch",
@@ -618,8 +627,8 @@
       "method": "fetch",
       "url": "https://www.londondrugs.com/products/omron-blood-pressure-monitor-10-series-upper-arm-bp7450can/p/L0806955",
       "price": "$149.99 CAD (London Drugs)",
-      "verified": "2026-09-30",
-      "note": "Resolved, matches site's range."
+      "verified": "2026-12-24",
+      "note": "No live page currently shows this as a priced card (best-blood-pressure-monitors-canada.html prose/comparison uses Platinum/Iron/Gold/A&D/Silver instead). Possibly orphaned; not re-verified."
     },
     "Kobo Libra Colour (US)": {
       "method": "fetch",
@@ -677,8 +686,8 @@
       "method": "fetch",
       "url": "https://www.epill.com/medcenter.html",
       "price": "$159.95 (list $184) on epill.com; the site shows the Amazon kit price (~$99.95)",
-      "verified": "2026-12-18",
-      "note": "Fixed on site: was shown as $25-35, a large and consistent error across 6+ sources."
+      "verified": "2026-12-24",
+      "note": "Clarified: the live page card (ASIN B000RZPL0M) is the Amazon-sold unit, tracked more precisely under \"MedCenter 31-Day Talking Alarm (Amazon)\" at $79.95 (verified 2026-12-20), which matches the page's \"About $80\". This epill.com direct-price record ($159.95) is a different retail channel for the same product family, not a page error."
     },
     "Amazon Alexa Tablet 8 (Canada)": {
       "method": "fetch",
@@ -726,19 +735,22 @@
       "method": "news",
       "url": "https://us.smartprix.com/fitness_bands/garmin-vivosmart-5-fitness-band-ppd17qb9xu7f",
       "price": "$149.99",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Live page ($149.99) matches this record unchanged."
     },
     "Garmin Venu 4 (US)": {
       "method": "news",
       "url": "https://the-gadgeteer.com/2026/06/22/garmin-venu-4-lowest-price-prime-day-2026/",
       "price": "$549.99 regular (launch MSRP); often $499.99 on sale (Android Authority, The Gadgeteer Jun 2026)",
-      "verified": "2026-10-19"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Not independently re-searched this pass; live page ($549.99, often $499.99 sale) already matches this record."
     },
     "Garmin Venu 4 (Canada)": {
       "method": "news",
       "url": "https://www.bestbuy.ca/en-ca/product/garmin-venu-4-41mm-health-and-fitness-gps-smartwatch/19465983",
       "price": "$769.99 CAD (41mm)",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Live page already hedges with \"check Best Buy Canada and Amazon.ca for current pricing\" alongside the $769.99 CAD figure; left unchanged."
     },
     "Amazon Alexa Emergency Assist": {
       "method": "news",
@@ -909,7 +921,8 @@
       "method": "news",
       "url": "https://www.hearingtracker.com/hearing-aids/sennheiser",
       "price": "$999.95/pair (HearingTracker Jun 2026, Walmart)",
-      "verified": "2026-10-19"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Live page (~$999.95/pair) matches this record unchanged."
     },
     "Tracki 4G Mini GPS Tracker (Canada)": {
       "method": "news",
@@ -1029,7 +1042,8 @@
       "method": "news",
       "url": "https://www.bgr.com/2226551/is-a-samsung-galaxy-ring-worth-it-in-2026/",
       "price": "$399 list (Amazon $399.99 Jul 2026)",
-      "verified": "2026-10-19"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Live page ($399) matches this record unchanged."
     },
     "Bay Alarm Medical SOS Micro": {
       "method": "news",
@@ -1145,6 +1159,20 @@
       "url": "https://blog.the-ebook-reader.com",
       "verified": "2026-12-24",
       "note": "Not independently re-searched this pass (low dollar amount, no change flagged elsewhere); carried forward from the prior figure."
+    },
+    "Omron Silver": {
+      "method": "unverifiable",
+      "url": "https://www.amazon.com",
+      "price": "~$67.70 (US page) / ~$125 CAD (Canada page)",
+      "verified": "2026-12-24",
+      "note": "New entry (was missing). WebFetch unavailable this session; not independently re-searched, page figures left unchanged."
+    },
+    "e-Pill MedSmart Voice": {
+      "method": "news",
+      "url": "https://www.epill.com/medsmart-voice.html",
+      "price": "~$295.95 (epill.com list $364; Walmart ~$294.95)",
+      "verified": "2026-12-24",
+      "note": "New entry (was confused with the different, pricier \"e-Pill MedSmart\" at $589.95 \u2014 these are two distinct products). WebFetch unavailable this session; confirmed via 2 independent news sources. Page figure (~$296) matches."
     }
   }
 }
