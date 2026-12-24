@@ -1192,6 +1192,13 @@
       "price": "About $60 CAD device, ~$55 CAD/mo (page figure, already marked \"confirm first\" on the page)",
       "verified": "2026-12-24",
       "note": "New entry (was missing). No confirmed CAD price found via search; Best Buy Canada lists a similar SP-04 pendant but price was not visible. Page already hedges with \"(review figure, confirm first)\"; left unchanged, needs human review."
+    },
+    "TV Ears Dual Digital Wireless Headset System": {
+      "method": "unverifiable",
+      "url": "https://www.tvears.com/product/digital-system/",
+      "price": "Page: $269.95 for two headsets. tvears.com lists its 5.0 Dual Digital System at $179.95 (sold out) \u2014 may be a different generation (5.8 vs 5.0).",
+      "verified": "2026-12-24",
+      "note": "New entry, newly found on black-friday-deals-for-seniors.html (never audited before this run). WebFetch unavailable this session; the $179.95 figure found does not clearly match the page's $269.95, but could be a different model generation. Left page unchanged, needs human review."
     }
   }
 }
