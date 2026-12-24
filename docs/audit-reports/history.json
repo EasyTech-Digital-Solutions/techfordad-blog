@@ -1,6 +1,137 @@
 [
   {
     "schema_version": 1,
+    "run_date": "2026-12-24",
+    "status": "partial",
+    "groups_audited": [
+      "medical alerts",
+      "phones",
+      "tablets/e-readers/laptops/keyboards",
+      "smart home",
+      "health",
+      "GPS trackers",
+      "guides",
+      "gift guides"
+    ],
+    "groups_total": 8,
+    "groups_missed": [],
+    "changed": [
+      {
+        "page": "blog/best-tablets-for-seniors.html",
+        "note": "iPad mini (A20 Pro) 256GB: $699 -> $799 (the $699 figure is Apple's 128GB price, confirmed via 2 independent news sources); added a dated correction note"
+      },
+      {
+        "page": "blog/best-tv-remotes-for-seniors.html",
+        "note": "Fixed 2 stray references to the old model number (48843) left over from a prior rename to 48844 (FAQ JSON-LD, prose, sidebar) - same product, not a price change"
+      },
+      {
+        "page": "blog/black-friday-deals-for-seniors-canada.html",
+        "note": "Blink Battery Doorbell 2K+ card's 'Covered in' link pointed at the Canada video-doorbells review, which does not actually feature Blink (Ring/Nest/eufy/Arlo only) - repointed to the US review where it's actually reviewed"
+      },
+      {
+        "page": "gift-guides/* (6 pages, regenerated)",
+        "note": "Avantree Ensemble TV headphones: $98.99 -> $109.99 (2 independent Dec 2026 sources: avantree.com, Walmart); refreshed 'checked' date to December 24, 2026"
+      },
+      {
+        "page": "scripts/build_gift_guides.py",
+        "note": "Not a page, but worth flagging: --checked only updates PRICE_DATE/MODIFIED in memory, not in the file, so --check failed against the committed pages until the module constants were updated by hand per the file's own top-of-file instruction"
+      }
+    ],
+    "discontinued": [],
+    "needs_human_review": [
+      {
+        "item": "Site-wide: WebFetch and all outbound HTTP (curl, Python requests/urllib) blocked all session",
+        "note": "Every external host returned 403/ENOTFOUND (confirmed with apple.com, google.com, techfordad.com, medicalguardian.com, amazon.com). This is the session's network policy, not a real outage. It made 'fetch' method verification, the mandatory post-push site-health check, check_amazon_listings.py and build_sources.py --verify all impossible this run. Every price check this run used WebSearch (news method) instead; results below are flagged accordingly. Recommend re-running with outbound network access enabled."
+      },
+      {
+        "item": "scripts/page_snapshot.py",
+        "note": "Tool does not exist in this repo. Skipped the baseline compare/accept steps (3.7) as instructed when the tool is missing."
+      },
+      {
+        "item": "Samsung Galaxy A17 5G (US)",
+        "note": "News sources conflict sharply: some show ~$199 launch/prepaid price, others ~$269.99-$270 (matches the page and Samsung's unlocked store). Possible SKU mismatch (carrier vs unlocked). Left page unchanged."
+      },
+      {
+        "item": "Samsung Galaxy A36 5G (Canada)",
+        "note": "No current CAD price found; one source hints at a possible A37 5G successor in some markets, not confirmed for Canada."
+      },
+      {
+        "item": "LifeStation Mobile medical alert system",
+        "note": "News sources disagree widely ($24.95-$46.95/mo depending on source). Page figure falls within NCOA's range; left unchanged."
+      },
+      {
+        "item": "Lifeline On the Go (Canada) / Lifeline Canada",
+        "note": "No CAD price published online (lifeline.ca is quote-only); US-dollar sources aren't a valid substitute."
+      },
+      {
+        "item": "Medical Guardian MGMove",
+        "note": "Monthly fee sources disagree ($38.95-$42.95); page figure is within range, left unchanged."
+      },
+      {
+        "item": "AT&T CL82407, AT&T EL52303 (Canada), VTech SN5147, VTech CareLine SN5127 (Canada), VTech CS6224-11 (Canada), VTech CS6124-2, Doro 7050, Doro PhoneEasy 626 (Canada), Artfone C1+ (Canada)",
+        "note": "Cordless/senior phones with no fetchable manufacturer price page and no clean 2-source news agreement this pass; all left unchanged from last pass's figures."
+      },
+      {
+        "item": "A&D Medical UA-767FAM Multi-User (Canada)",
+        "note": "price-sources.json had drifted from the live page (recorded $89.99 vs page's $80.74); synced the record to the page, but neither figure is freshly confirmed this pass."
+      },
+      {
+        "item": "Lenovo IdeaPad 5 15.6-inch, Acer Chromebook Plus 514",
+        "note": "News search returned very wide, inconsistent price ranges; left unchanged."
+      },
+      {
+        "item": "Nettech Big Button TV Remote, Kasa Smart Plug (EP25) + Tapo Smart Bulb (L530E)",
+        "note": "Amazon-only listings with no manufacturer price page, same situation as the large-print keyboards."
+      },
+      {
+        "item": "MedMinder Automatic Pill Dispenser",
+        "note": "Page already uses the low end of a $49.99-$125/mo range found previously; no firmer figure found this pass."
+      },
+      {
+        "item": "Family1st GPS Pendant",
+        "note": "Monthly fee ($21.95) confirmed, but device price on page (~$26) is below the $29.95 found on family1st.io - may be a sale price."
+      },
+      {
+        "item": "Senior Protection On-The-Go Pro Pendant (Canada)",
+        "note": "No confirmed CAD price found; the page already self-hedges with '(review figure, confirm first)'."
+      },
+      {
+        "item": "TV Ears Dual Digital Wireless Headset System",
+        "note": "Page says $269.95 for two headsets; tvears.com's own 5.0 Dual Digital System is listed at $179.95 (sold out). May be a different generation (5.0 vs 5.8); left unchanged."
+      },
+      {
+        "item": "Click & Grow indoor herb garden (gift guides)",
+        "note": "News sources range $69.99-$125.99 with no clear current regular price; left unchanged."
+      },
+      {
+        "item": "check_amazon_listings.py (gift guides ASIN check)",
+        "note": "Could not run: amazon.com blocked by the network policy, not by Amazon. Did not treat this as a 'listing unavailable' signal."
+      },
+      {
+        "item": "build_sources.py --verify (sources link check)",
+        "note": "Every URL failed with the same network-policy block, including non-CRTC/Canada.ca sites that normally pass. The result is meaningless this run - not a real link-health signal. Did not move any 'checked' dates."
+      }
+    ],
+    "content_freshness": [],
+    "images_needing_attention": [],
+    "site_health": {
+      "checked": false,
+      "ok": null,
+      "note": "WebFetch could not reach any host this session (network policy blocks all outbound hosts, confirmed against apple.com, google.com and techfordad.com itself), so the post-push smoke check could not be performed after any of the 8 group pushes. All commits still passed check_site.py --all and build_nav.py --check (purely local, no network) before pushing. Recommend a manual check of https://www.techfordad.com/ and a couple of changed pages, or a re-run of tests/run.sh --live once network access is available."
+    },
+    "coverage": {
+      "verified_by_fetch": 0,
+      "verified_by_news": 15,
+      "unverified": 38
+    },
+    "site_stats": {
+      "products_compared_claim": 100,
+      "source_links_failing": null,
+      "gift_guides_last_checked": "2026-12-24"
+    }
+  },
+  {
+    "schema_version": 1,
     "run_date": "2026-10-01",
     "status": "partial",
     "groups_audited": [
