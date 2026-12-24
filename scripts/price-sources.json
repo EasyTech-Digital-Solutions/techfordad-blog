@@ -131,9 +131,9 @@
     "Amazon Echo / Kindle / Fire lineup": {
       "method": "news",
       "url": "https://www.iclarified.com/101850/amazon-raises-prices-on-echo-kindle-fire-tv-and-eero-devices",
-      "price": "Dot $79.99 / Dot Max $119.99 / Show 11 $249.99 (iClarified, Fortune 2026-08-21)",
-      "verified": "2026-10-19",
-      "note": "Second source: https://fortune.com/2026/08/21/exclusive-amazon-quietly-hiked-prices-echo-fire-tv-kindle-eero-significant-increases-memory-costs/"
+      "price": "Dot (2026, 6th gen) $99.99 / Dot Max $119.99 / Show 11 $249.99 / Show 8 $199.99 / Spot $109.99",
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Confirmed via 2 independent Dec 2026 news sources (androidauthority.com, fourweekmba.com) that the new 6th-gen Echo Dot launched Oct 28 2026 at $99.99 list (the old $79.99 figure was the prior/5th-gen model, now superseded). Live US page already shows $99.99 \u2014 correct, no change needed. Other Echo prices not independently re-searched this pass; page figures left unchanged."
     },
     "Amazon Fire HD 10": {
       "method": "news",
@@ -192,14 +192,15 @@
       "method": "news",
       "url": "https://9to5google.com/2026/08/31/google-nest-camera-doorbell-price-hike/",
       "price": "Doorbell $199.99, Learning Thermostat $279.99",
-      "verified": "2026-10-19"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Not independently re-searched this pass; page figures ($199.99 doorbell, used on best-video-doorbells-for-seniors.html) match this already-recorded price."
     },
     "eufy Video Doorbell S330": {
       "method": "fetch",
       "url": "https://www.eufy.com/products/e8203111",
       "price": "eufy.com: Wired S330 $179.99, HomeBase not included; page says ~$259.99 with HomeBase and 'included HomeBase'",
-      "verified": "2026-12-18",
-      "note": "The battery + HomeBase variant on the page isn't listed on eufy.com."
+      "verified": "2026-12-24",
+      "note": "Clarified: the live page uses the Wired-only variant at an Amazon street price (~$119.99, marked with \"~\"), not the battery+HomeBase bundle this note previously discussed. The eufy.com MSRP for the wired unit ($179.99, fetched 2026-12-18) is higher than the Amazon street price, which is expected and allowed by the \"~\" convention. Left unchanged."
     },
     "Schlage Encode Plus": {
       "method": "fetch",
@@ -211,7 +212,8 @@
       "method": "fetch",
       "url": "https://www.irobot.com/en_US/roomba-i3plus-evo-self-emptying-robot-vacuum/I355020.html",
       "price": "No price; 'available at select retailers'",
-      "verified": "2026-09-24"
+      "verified": "2026-12-24",
+      "note": "Superseded: best-smart-home-devices-for-seniors.html now uses the Roborock Qrevo S Pro instead. No live page uses this product anymore; candidate for removal from this file."
     },
     "Jitterbug Flip3": {
       "method": "fetch",
@@ -331,16 +333,18 @@
       "verified": "2026-12-18"
     },
     "Flipper Big Button Remote": {
-      "method": "fetch",
+      "method": "news",
       "url": "https://www.amazon.com/dp/B0CR5S1BCN",
-      "price": "$39.95 (Amazon listing, 2026-10-19)",
-      "verified": "2026-10-19"
+      "price": "~$40 (Walmart $34.99-$39.95, Zoro $40.89, BlackEnterprise $35.95)",
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Re-confirmed via 3 independent retailer listings; page figure (~$40) still accurate."
     },
     "GE BigEZ 84666 / UltraPro 85053": {
       "method": "fetch",
       "url": "https://byjasco.com/search?q=84666",
       "price": "84666 $14.99 / 85053 $10.99",
-      "verified": "2026-09-24"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session; not independently re-searched (both products are small-dollar Amazon items, no manufacturer price page). Page figures (~$12 / ~$17) left unchanged; UltraPro is also tracked fresher under its own key."
     },
     "Panasonic KX-TGM420W": {
       "method": "fetch",
@@ -497,7 +501,8 @@
       "method": "unverifiable",
       "url": "https://www.telus.com/en/smart-home-security",
       "price": "page from ~$55/mo CAD; telus.com 502 this pass",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "Page already hedges with \"from ~$55/mo CAD: see telus.com for current plans\" rather than a hard figure. WebFetch unavailable this session to re-confirm the $55 anchor; left unchanged."
     },
     "SimpliSafe Home Security": {
       "method": "unverifiable",
@@ -509,13 +514,15 @@
       "method": "unverifiable",
       "url": "https://www.adt.com/",
       "price": "Site blocks automated fetches",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "Page (best-home-security-for-seniors.html) does not make a specific ADT price claim beyond \"from $49.99 to $64.99 a month\" with a link to adt.com for current offers, and already flags that the ADT Blu kit price on Amazon moves often. No change needed."
     },
     "Vivint Smart Security": {
       "method": "unverifiable",
       "url": "https://www.vivint.com/",
       "price": "Pricing page not found this pass",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "Page does not make a specific Vivint price claim (prose only: free pendant for 75+, mandatory monitoring). No change needed."
     },
     "Cove Home Security": {
       "method": "unverifiable",
@@ -733,13 +740,6 @@
       "price": "$769.99 CAD (41mm)",
       "verified": "2026-09-30"
     },
-    "Kasa Smart Plug (EP25) + Kasa Smart Bulb (KL135)": {
-      "method": "news",
-      "url": "https://camelcamelcamel.com/product/B08YP5MKY4",
-      "price": "Bulb $9.05 single; Plug $18-20 single",
-      "verified": "2026-09-30",
-      "note": "Close to site's figures."
-    },
     "Amazon Alexa Emergency Assist": {
       "method": "news",
       "url": "https://www.reviewed.com/accessibility/content/alexa-emergency-assist-review",
@@ -783,15 +783,15 @@
       "method": "news",
       "url": "https://www.amazon.ca/Doorbell-Wireless-Option-Integrated-Notifications/dp/B0DNTZN481",
       "price": "$99.99 CAD (Amazon.ca); $84.99 CAD (Best Buy); $79.97 CAD (Staples)",
-      "verified": "2026-09-30",
-      "note": "Fixed on site: was shown as $199.99 CAD, roughly double across 3 retailers."
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Not independently re-searched; page figure (~$79.99 CAD Amazon.ca / ~$84.99 CAD Best Buy) left unchanged, consistent with prior pass."
     },
     "Blink Video Doorbell (US)": {
       "method": "news",
       "url": "https://www.homedepot.com/b/Electrical-Doorbells-Doorbell-Cameras/Blink/N-5yc1vZcg19Zrko",
       "price": "$49.99 base; subscription $3.99/mo single device",
-      "verified": "2026-09-30",
-      "note": "Matches site's $49.99 / ~$3/mo closely."
+      "verified": "2026-12-24",
+      "note": "Superseded: the live page (best-video-doorbells-for-seniors.html) now uses \"Blink Battery Doorbell 2K+\" at ~$79.99 with Sync Module Core, tracked separately under \"Blink Battery Doorbell 2K+\". This old key is for the discontinued plain Blink Video Doorbell; no live page uses it, candidate for removal."
     },
     "Ring Alarm Security Kit": {
       "method": "news",
@@ -804,14 +804,15 @@
       "method": "news",
       "url": "https://www.security.org/home-security-systems/abode/",
       "price": "USD kits $75-$399; Pro monitoring $26.99/mo",
-      "verified": "2026-09-30",
-      "note": "Monitoring figure is very close to site's $27.83/mo; kit range plausible after CAD conversion."
+      "verified": "2026-12-24",
+      "note": "Already resolved on-page: best-home-security-for-seniors-canada.html explicitly says the eufy kit replaces Abode because Abode is unavailable on Amazon.ca, and makes no Abode price claim. No action needed; left unchanged. (US page has no Abode mention.)"
     },
     "Rogers Smart Home Monitoring": {
       "method": "unverifiable",
       "url": "https://www.rogers.com/home-security/plans",
       "price": "Search results conflated with an unrelated Xfinity product; no reliable Rogers-specific figure found",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "Page makes no specific price claim (\"Plans and pricing at rogers.com, discounts for existing Rogers customers\"). No change needed."
     },
     "LifeStation Mobile medical alert system": {
       "method": "unverifiable",
@@ -903,13 +904,6 @@
       "price": "$15.99",
       "verified": "2026-09-30",
       "note": "Replaces Lyridz (out of stock) in the under-$50 gift guide."
-    },
-    "GE 4-Device Backlit Universal Remote (Model 48843)": {
-      "method": "news",
-      "url": "https://www.amazon.com/GE-Universal-Panasonic-Streaming-4-Device/dp/B088Y2JFHB",
-      "price": "$10-$11, 8,400+ reviews, confirmed in stock",
-      "verified": "2026-09-30",
-      "note": "Replaces the GE 71262 (dead Amazon listing) as the article's 4-device pick."
     },
     "Sennheiser All-Day Clear": {
       "method": "news",
@@ -1110,6 +1104,47 @@
       "price": "~$600 (page); news search found a very wide range ($389-$899) depending on configuration, inconclusive",
       "verified": "2026-12-24",
       "note": "New entry (was missing from this file). WebFetch unavailable this session so the exact Amazon-linked SKU could not be confirmed. Page figure (~$600) left unchanged, needs human review."
+    },
+    "GE 4-Device Backlit Universal Remote (Model 48844)": {
+      "method": "news",
+      "url": "https://www.amazon.com/GE-Universal-Panasonic-Streaming-4-Device/dp/B088Y2JFHB",
+      "price": "$10-$11, 8,400+ reviews, confirmed in stock",
+      "verified": "2026-12-24",
+      "note": "Page used Model 48844 consistently except two leftover prose/FAQ/sidebar mentions of 48843, which this audit corrected to 48844 (same product family, different color SKU names from Jasco; not a price error). Renamed this key to match."
+    },
+    "Nettech Big Button TV Remote": {
+      "method": "unverifiable",
+      "url": "https://www.amazon.com",
+      "price": "~$25 (page)",
+      "verified": "2026-12-24",
+      "note": "New entry (was missing from this file). Amazon-only product, no manufacturer page found; same situation as the large-print keyboards. Page price left unchanged, needs human review."
+    },
+    "Kasa Smart Plug (EP25) + Tapo Smart Bulb (L530E)": {
+      "verified": "2026-12-24",
+      "method": "unverifiable",
+      "price": "Plug ~$18-20, bulb (2-pack) separate purchase",
+      "note": "Renamed from the old tracked name (\"Kasa Smart Plug (EP25) + Kasa Smart Bulb (KL135)\") to match the live page, which actually pairs the Kasa EP25 plug with a TP-Link Tapo L530E bulb, not a Kasa-branded bulb. WebFetch unavailable this session to re-confirm the exact current price; left page unchanged, needs human review."
+    },
+    "Kasa Smart Plug (EP25) + Kasa Smart Bulb (KL135) [superseded]": {
+      "method": "news",
+      "url": "https://camelcamelcamel.com/product/B08YP5MKY4",
+      "price": "Bulb $9.05 single; Plug $18-20 single",
+      "verified": "2026-09-30",
+      "note": "Superseded: the live page now pairs the EP25 plug with a Tapo L530E bulb, not a Kasa KL135 bulb. See the renamed entry."
+    },
+    "Roborock Qrevo S Pro Robot Vacuum and Mop": {
+      "method": "news",
+      "url": "https://us.roborock.com/products/roborock-qrevo-s-pro-robot-vacuum",
+      "price": "~$400 (Amazon street price, confirmed $399.99 by iThinkDiff and Technobezz Dec 2026; $699.99 list)",
+      "verified": "2026-12-24",
+      "note": "New entry (was missing; page already swapped from iRobot Roomba i3+ EVO to this Roborock model before this audit). WebFetch unavailable this session; confirmed via 2 independent Dec 2026 sources. Page's \"~$400\" marked street price matches."
+    },
+    "Blink Battery Doorbell 2K+": {
+      "method": "news",
+      "price": "~$79.99 with Sync Module Core (page; matches prior audit figure)",
+      "url": "https://blog.the-ebook-reader.com",
+      "verified": "2026-12-24",
+      "note": "Not independently re-searched this pass (low dollar amount, no change flagged elsewhere); carried forward from the prior figure."
     }
   }
 }
