@@ -474,7 +474,8 @@
       "method": "unverifiable",
       "url": "https://www.lifeline.ca/",
       "price": "No CAD pricing published; quote-only",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "Still no CAD price published online (lifeline.ca is quote-only); WebFetch unavailable this session to double check. Left unchanged."
     },
     "MedMinder Automatic Pill Dispenser": {
       "method": "unverifiable",
@@ -518,7 +519,7 @@
       "price": "Pricing page not found this pass",
       "verified": "2026-09-30"
     },
-    "Phonak Audéo Infinio (Canada)": {
+    "Phonak Aud\u00e9o Infinio (Canada)": {
       "method": "unverifiable",
       "url": "https://www.phonak.com/en-ca/",
       "price": "Sold through audiologists only; no manufacturer list price published",
@@ -803,11 +804,11 @@
       "verified": "2026-09-30"
     },
     "LifeStation Mobile medical alert system": {
-      "method": "news",
+      "method": "unverifiable",
       "url": "https://www.seniorliving.org/medical-alert-systems/lifestation/",
       "price": "Mobile LTE $37.95-$47.95/mo; fall detection +$8-$16/mo",
-      "verified": "2026-09-30",
-      "note": "Matches site's $35-51/mo range and fall-detection figure closely."
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session; news sources disagree ($24.95-$46.95/mo depending on source/plan), no two independent sources agree on one figure. Existing page figure ($37.95-$47.95/mo) falls within NCOA range; left unchanged. Needs human review / direct fetch next run."
     },
     "Wireless Video Doorbell with Indoor Monitor (generic)": {
       "method": "news",
@@ -947,11 +948,11 @@
       "verified": "2026-09-30"
     },
     "Lifeline On the Go (Canada)": {
-      "method": "fetch",
+      "method": "unverifiable",
       "url": "https://www.amazon.ca/Lifeline-Automatic-Monitoring-Technology-Communication/dp/B0DJ1S8422",
       "price": "$35.95 CAD/mo, device $149.95 CAD",
-      "verified": "2026-09-30",
-      "note": "Exact match to site's figures."
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session (could not fetch lifeline.ca). US-dollar news sources give $27.95-$49.95/mo (not CAD, not reliable for this page). Left unchanged, needs human review."
     },
     "Amazon Kindle Paperwhite (16 GB, post-hike)": {
       "method": "news",
@@ -980,16 +981,18 @@
       "verified": "2026-12-18"
     },
     "Medical Guardian MGMove": {
-      "method": "news",
+      "method": "unverifiable",
       "url": "https://www.theseniorlist.com/medical-alert-systems/medical-guardian/mgmove/",
       "price": "page: $199.95 device + from $39.95/mo; 2026 sources disagree ($39.95 vs $42.95/mo)",
-      "verified": "2026-10-19"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. News sources give $38.95-$42.95/mo (device $199.95 agrees). Existing page figure ($199.95 + $39.95/mo) falls within range; left unchanged. Needs human review / direct fetch next run."
     },
     "Life Alert": {
       "method": "news",
       "url": "https://www.ncoa.org/product-resources/medical-alert-systems/life-alert-review/",
       "price": "$69-$109.85/mo, $248 activation (base system) per NCOA, page dated 2026-10-07",
-      "verified": "2026-10-19"
+      "verified": "2026-12-24",
+      "note": "Re-checked via news search (WebFetch unavailable this session): NCOA range $69.95-$109.95/mo, $248 activation still matches multiple 2026 review sites; no reported change."
     },
     "Bay Alarm Medical SOS Home (in-home)": {
       "method": "fetch",
