@@ -355,10 +355,11 @@
       "verified": "2026-12-18"
     },
     "Tracki GPS": {
-      "method": "fetch",
+      "method": "news",
       "url": "https://tracki.com/products/tracki-2025-4g-model-mini-real-time-gps-tracker-2-years-subscription-included",
       "price": "page ~$14.90 device + $19.95/mo; tracki.com now sells subscription bundles ($142.29 with 2 yrs)",
-      "verified": "2026-09-24"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Live page figure (~$114 with 6 months of service / $19.95 unlimited monthly) is consistent with this record. Needs human review for an exact device-only price."
     },
     "LandAirSea 54": {
       "method": "fetch",
@@ -370,7 +371,8 @@
       "method": "unverifiable",
       "url": "https://www.angelsense.com/pricing/",
       "price": "Prices not in page content",
-      "verified": "2026-09-24"
+      "verified": "2026-12-24",
+      "note": "Orphaned/superseded: no live page shows these as a combined untitled entry; AngelSense is tracked properly under its own US/Canada keys. Jiobit is not used on any live page (jiobit.com adult tracker page redirects to Life360 pet products, consistent with a discontinued product). Candidate for removal."
     },
     "Withings BPM Connect / Sleep Analyzer": {
       "method": "news",
@@ -409,7 +411,8 @@
       "method": "news",
       "url": "https://www.verizon.com/products/chipolo-one-point-item-finder/",
       "price": "$27.99-$29 single / $79 4-pack",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "Orphaned on blog/guides pages (not used by best-gps-trackers-for-seniors.html or its Canada twin). May still be used in gift-guides; checked separately in that step."
     },
     "ASUS Vivobook 16 (X1607QA-PB54)": {
       "method": "fetch",
@@ -457,8 +460,8 @@
       "method": "news",
       "url": "https://hotairtag.com/jiobit-alternative/",
       "price": "Discontinued? jiobit.com adult page redirects to Life360 pet GPS; reports (Mar, Jul 2026) say Life360 no longer sells new Jiobits",
-      "verified": "2026-09-30",
-      "note": "Close to the site's existing $99.99 / $8.99/mo figures; left as-is."
+      "verified": "2026-12-24",
+      "note": "Orphaned: no live page uses Jiobit. Likely discontinued (jiobit.com redirects to Life360 pet tracking). Candidate for removal."
     },
     "Costco Canada Hearing Centre": {
       "method": "news",
@@ -499,7 +502,8 @@
       "method": "unverifiable",
       "url": "https://liltracker.ca/",
       "price": "No pricing shown on site; phone/email quote only",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "Still no page price shown (not used on best-gps-trackers-for-seniors.html as a priced card); quote-only on the maker site. Left unchanged."
     },
     "Telus SmartHome Security (formerly ADT Canada)": {
       "method": "unverifiable",
@@ -654,7 +658,8 @@
       "method": "news",
       "url": "https://www.angelsense.com/pricing/",
       "price": "page from $39.99/mo; angelsense.com pricing page shows no figures",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Live page (From $39.99/mo) matches this record unchanged."
     },
     "AngelSense Guardian Kit (Canada)": {
       "method": "fetch",
@@ -1173,6 +1178,20 @@
       "price": "~$295.95 (epill.com list $364; Walmart ~$294.95)",
       "verified": "2026-12-24",
       "note": "New entry (was confused with the different, pricier \"e-Pill MedSmart\" at $589.95 \u2014 these are two distinct products). WebFetch unavailable this session; confirmed via 2 independent news sources. Page figure (~$296) matches."
+    },
+    "Family1st GPS Pendant": {
+      "method": "news",
+      "url": "https://family1st.io/products/portable-gps-tracker",
+      "price": "Device ~$29.95 (Family1st.io); subscription $21.95/mo confirmed on the Portable GPS Tracker page",
+      "verified": "2026-12-24",
+      "note": "New entry (was missing). WebFetch unavailable this session; confirmed monthly fee via family1st.io product page text in search results. Page device price (~$26) is slightly below the $29.95 figure found \u2014 may be a sale price; left unchanged, flagged for human review."
+    },
+    "Senior Protection On-The-Go Pro Pendant": {
+      "method": "unverifiable",
+      "url": "https://www.bestbuy.ca/en-ca/product/medical-alert-on-the-go-pendant-with-fall-detection-gps-two-way-voice-includes-1-month-of-24-7-emergency-response-monitoring/16945581",
+      "price": "About $60 CAD device, ~$55 CAD/mo (page figure, already marked \"confirm first\" on the page)",
+      "verified": "2026-12-24",
+      "note": "New entry (was missing). No confirmed CAD price found via search; Best Buy Canada lists a similar SP-04 pendant but price was not visible. Page already hedges with \"(review figure, confirm first)\"; left unchanged, needs human review."
     }
   }
 }
