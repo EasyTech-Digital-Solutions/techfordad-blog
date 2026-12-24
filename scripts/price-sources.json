@@ -225,10 +225,11 @@
       "verified": "2026-12-18"
     },
     "Samsung Galaxy A17 5G (US)": {
-      "method": "news",
+      "method": "unverifiable",
       "url": "https://www.sammobile.com/news/samsung-launches-galaxy-a17-5g-canada/",
       "price": "US list ~$269.99; Canada $269.99 CAD (SamMobile, MobileSyrup)",
-      "verified": "2026-10-19"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session (samsung.com not fetchable). News sources conflict sharply between a $199 launch/prepaid-carrier price and the page/Samsung-unlocked-store figure of ~$269.99-$270 \u2014 may be different SKUs (unlocked vs carrier). Left page figure unchanged pending a real fetch of samsung.com/us/smartphones/galaxy-a17-5g/. Needs human review."
     },
     "Lively Mobile2": {
       "method": "fetch",
@@ -544,41 +545,46 @@
       "verified": "2026-12-21"
     },
     "VTech SN5147 Amplified Cordless Phone": {
-      "method": "news",
+      "method": "unverifiable",
       "url": "https://www.vtechphones.com/",
       "price": "page ~$114.95; retailers $110-$158",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Retailer range unchanged ($110-$158). Left unchanged, needs human review."
     },
     "VTech CS6224-11 DECT 6.0 Cordless Phone (Canada)": {
-      "method": "fetch",
+      "method": "unverifiable",
       "url": "https://www.walmart.ca/en/ip/VTech-DECT-6-0-Cordless-Answering-System-with-Caller-ID-Call-Waiting-CS6224-11-Black/6000202710418",
       "price": "CAD$32.97",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session (amazon.ca not fetchable). Left unchanged, needs human review."
     },
     "AT&T CL82407 4-Handset System": {
-      "method": "news",
+      "method": "unverifiable",
       "url": "https://telephones.att.com/pd/3738/CL82407-4-handset-cordless-answering-system-with-smart-call-blocker",
       "price": "page ~$114.95; AT&T store not fetchable; only resellers found",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session (telephones.att.com and resellers could not be fetched). Search found only related-model prices (CL82415 ~$137-139.95), not the exact CL82407. Left unchanged, needs human review."
     },
     "AT&T EL52303 3-Handset Cordless Phone System (Canada)": {
-      "method": "news",
+      "method": "unverifiable",
       "url": "https://telephones.att.com/pd/2375/EL52303-3-handset-cordless-answering-system-with-caller-ID-call-waiting",
       "price": "$72.95 USD official / $64.99 Walmart US; CAD$84.89 (Walmart.ca) plausible but not directly confirmed",
-      "verified": "2026-09-30",
-      "note": "Needs a CAD-specific source."
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. No fresh CAD figure found beyond existing Walmart.ca note. Left unchanged, needs human review."
     },
     "Doro 7050": {
-      "method": "news",
+      "method": "unverifiable",
       "url": "https://www.consumercellular.com/",
       "price": "page ~$49.99; no current official price found",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. No official current price found (same gap as last pass). Left unchanged, needs human review."
     },
     "Artfone C1+ 4G Senior Cell Phone (Canada)": {
-      "method": "news",
+      "method": "unverifiable",
       "url": "https://www.amazon.ca/artfone-Seniors%E4%B8%A8Unlocked-Button%E4%B8%A81800mAh-Battery%E4%B8%A8Charging-Reporting%E4%B8%A8Speed/dp/B0DFYKWSNZ",
       "price": "$54.99 CAD (Amazon.ca)",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session (amazon.ca not fetchable). No independent CAD source found this pass. Left unchanged, needs human review."
     },
     "Omron BP-7365 with AFib Screening": {
       "method": "news",
@@ -915,11 +921,11 @@
       "note": "Site's ~$40 device / $14-20/mo CAD is within this spread."
     },
     "VTech CareLine SN5127 Amplified Cordless Phone (Canada)": {
-      "method": "news",
+      "method": "unverifiable",
       "url": "https://www.amazon.ca/VTech-SN5127-Dect_6-0-1-Handset-Telephone/dp/B07TB4RKT9",
       "price": "$80-$119.99 CAD across retailers",
-      "verified": "2026-09-30",
-      "note": "Matches site's $80-100 range closely."
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Retailer range unchanged ($80-$119.99 CAD). Left unchanged, needs human review."
     },
     "Clarity XLC8 Amplified Bluetooth Cordless Phone (Canada)": {
       "method": "fetch",
@@ -935,17 +941,18 @@
       "verified": "2026-12-18"
     },
     "Doro PhoneEasy 626 (Canada)": {
-      "method": "news",
+      "method": "unverifiable",
       "url": "https://www.bestbuy.ca/en-ca/product/refurbished-good-doro-phoneeasy-626-unlocked-cell-phone/14880466",
       "price": "$66-$119 CAD across new/refurbished listings",
-      "verified": "2026-09-30",
-      "note": "Overlaps site's $99-149 CAD range."
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Retailer range unchanged ($66-$119 CAD, new vs refurbished). Left unchanged, needs human review."
     },
     "VTech CS6124-2 (2-Handset)": {
       "method": "unverifiable",
       "url": "",
       "price": "Search only resolved the single-handset CS6124 ($27.84-$41.99); the specific -2 variant not distinctly confirmed",
-      "verified": "2026-09-30"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. Search still only resolves the 1-handset CS6124, not the 2-handset variant. Left unchanged, needs human review."
     },
     "Lifeline On the Go (Canada)": {
       "method": "unverifiable",
@@ -1001,10 +1008,11 @@
       "verified": "2026-12-18"
     },
     "Samsung Galaxy A36 5G (Canada)": {
-      "method": "news",
+      "method": "unverifiable",
       "url": "https://mobilesyrup.com/2025/03/28/samsung-galaxy-a36-canada-pricing/",
       "price": "page: from ~$499 CAD; launch $529.99 CAD, carriers ~$528-530",
-      "verified": "2026-10-19"
+      "verified": "2026-12-24",
+      "note": "WebFetch unavailable this session. No CAD price found this pass; one source suggests Samsung may have a newer A37 5G successor in some markets, not confirmed for Canada. Left unchanged, needs human review."
     },
     "Panasonic KX-TGM470W (Canada)": {
       "method": "unverifiable",
